@@ -1,0 +1,25 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.apifymcpfactory-droid/eu-vat-validator",
+    "title": "EU VAT Validator (VIES)",
+    "description": "Bulk-validates EU VAT numbers against the European Commission's official VIES service.",
+    "repository": {
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers",
+        "source": "github"
+    },
+    "version": "1.0.0",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "description": "Apify API token as 'Bearer <token>'. Optional if your MCP client supports OAuth.",
+                    "isRequired": false,
+                    "isSecret": true
+                }
+            ]
+        }
+    ]
+}

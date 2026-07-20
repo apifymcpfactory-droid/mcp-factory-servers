@@ -1,0 +1,25 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.apifymcpfactory-droid/llms-txt-checker",
+    "title": "llms.txt Checker - AI Readiness Audit",
+    "description": "Checks llms.txt, AI crawler access in robots.txt, and sitemap - with a 0-100 AI readiness score.",
+    "repository": {
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers",
+        "source": "github"
+    },
+    "version": "1.0.0",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+            "headers": [
+                {
+                    "name": "Authorization",
+                    "description": "Apify API token as 'Bearer <token>'. Optional if your MCP client supports OAuth.",
+                    "isRequired": false,
+                    "isSecret": true
+                }
+            ]
+        }
+    ]
+}
