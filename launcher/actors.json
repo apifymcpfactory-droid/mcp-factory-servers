@@ -1,0 +1,224 @@
+{
+  "generatedAt": "2026-11-30T15:32:22.649Z",
+  "inventoryAt": "2026-11-30T13:06:27.152Z",
+  "owner": "apifmcpfactory",
+  "actors": [
+    {
+      "name": "tech-stack-detector",
+      "title": "Website Technology Detector: Tech Stack Scanner",
+      "actor": "apifmcpfactory/tech-stack-detector",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector",
+      "productUrl": "https://apify.com/apifmcpfactory/tech-stack-detector"
+    },
+    {
+      "name": "eu-vat-validator",
+      "title": "EU VAT Validator (VIES): Verify & Bulk-Check VAT IDs",
+      "actor": "apifmcpfactory/eu-vat-validator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+      "productUrl": "https://apify.com/apifmcpfactory/eu-vat-validator"
+    },
+    {
+      "name": "llms-txt-checker",
+      "title": "llms.txt Checker: AI Search Readiness Audit",
+      "actor": "apifmcpfactory/llms-txt-checker",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-checker"
+    },
+    {
+      "name": "llms-txt-generator",
+      "title": "llms.txt Generator: Make Any Website AI-Readable",
+      "actor": "apifmcpfactory/llms-txt-generator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-generator"
+    },
+    {
+      "name": "pdf-toolkit",
+      "title": "PDF Toolkit: Merge, Split, Compress & Convert PDFs.",
+      "actor": "apifmcpfactory/pdf-toolkit",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "productUrl": "https://apify.com/apifmcpfactory/pdf-toolkit"
+    },
+    {
+      "name": "llms-txt-suite",
+      "title": "llms.txt Checker, Generator & Monitor: AI Search Readiness.",
+      "actor": "apifmcpfactory/llms-txt-suite",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-suite"
+    },
+    {
+      "name": "sanctions-screening",
+      "title": "Sanctions Screening Suite: OFAC, EU, UK, UN & PEP Watchlists",
+      "actor": "apifmcpfactory/sanctions-screening",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening",
+      "productUrl": "https://apify.com/apifmcpfactory/sanctions-screening"
+    },
+    {
+      "name": "iban-validator",
+      "title": "IBAN Validator: Verify & Bulk-Check Bank IBANs",
+      "actor": "apifmcpfactory/iban-validator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator",
+      "productUrl": "https://apify.com/apifmcpfactory/iban-validator"
+    },
+    {
+      "name": "email-domain-checker",
+      "title": "Email & Domain Auth Checker: MX, SPF, DKIM & DMARC",
+      "actor": "apifmcpfactory/email-domain-checker",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker",
+      "productUrl": "https://apify.com/apifmcpfactory/email-domain-checker"
+    },
+    {
+      "name": "domain-health-audit",
+      "title": "Domain Health Audit: DNS, WHOIS, SSL, SPF, DKIM & DMARC",
+      "actor": "apifmcpfactory/domain-health-audit",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "productUrl": "https://apify.com/apifmcpfactory/domain-health-audit"
+    },
+    {
+      "name": "jobs-api-all-sources",
+      "title": "Jobs API — All Sources",
+      "actor": "apifmcpfactory/jobs-api-all-sources",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources",
+      "productUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
+    },
+    {
+      "name": "workday-jobs-api",
+      "title": "Workday Jobs API - Careers Site Scraper & Hiring Feed",
+      "actor": "apifmcpfactory/workday-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/workday-jobs-api"
+    },
+    {
+      "name": "accenture-jobs-api",
+      "title": "Accenture Jobs API + Report",
+      "actor": "apifmcpfactory/accenture-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/accenture-jobs-api"
+    },
+    {
+      "name": "homedepot-jobs-api",
+      "title": "Home Depot Jobs API",
+      "actor": "apifmcpfactory/homedepot-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/homedepot-jobs-api"
+    },
+    {
+      "name": "target-jobs-api",
+      "title": "Target Jobs API + Report",
+      "actor": "apifmcpfactory/target-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/target-jobs-api"
+    },
+    {
+      "name": "bankofamerica-jobs-api",
+      "title": "Bank of America Jobs API",
+      "actor": "apifmcpfactory/bankofamerica-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api"
+    },
+    {
+      "name": "lowes-jobs-api",
+      "title": "Lowe's Jobs API + Report",
+      "actor": "apifmcpfactory/lowes-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/lowes-jobs-api"
+    },
+    {
+      "name": "walmart-jobs-api",
+      "title": "Walmart Jobs API + Report",
+      "actor": "apifmcpfactory/walmart-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/walmart-jobs-api"
+    },
+    {
+      "name": "ups-jobs-api",
+      "title": "UPS Jobs API + Report",
+      "actor": "apifmcpfactory/ups-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/ups-jobs-api"
+    },
+    {
+      "name": "wellsfargo-jobs-api",
+      "title": "Wells Fargo Jobs API",
+      "actor": "apifmcpfactory/wellsfargo-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api"
+    },
+    {
+      "name": "teleperformancebenelux-jobs-api",
+      "title": "Teleperformance Benelux",
+      "actor": "apifmcpfactory/teleperformancebenelux-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api"
+    },
+    {
+      "name": "twilio-jobs-api",
+      "title": "Twilio Jobs API + Report",
+      "actor": "apifmcpfactory/twilio-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/twilio-jobs-api"
+    },
+    {
+      "name": "wise-jobs-api",
+      "title": "Wise Jobs API + Report",
+      "actor": "apifmcpfactory/wise-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/wise-jobs-api"
+    },
+    {
+      "name": "tripadvisor-jobs-api",
+      "title": "Tripadvisor Jobs API",
+      "actor": "apifmcpfactory/tripadvisor-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api"
+    },
+    {
+      "name": "taketwo-jobs-api",
+      "title": "Take-Two Jobs API + Report",
+      "actor": "apifmcpfactory/taketwo-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/taketwo-jobs-api"
+    },
+    {
+      "name": "dropbox-jobs-api",
+      "title": "Dropbox Jobs API + Report",
+      "actor": "apifmcpfactory/dropbox-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/dropbox-jobs-api"
+    },
+    {
+      "name": "htf-instagram-discovery",
+      "title": "Instagram Content Test Planner & Scraper",
+      "actor": "apifmcpfactory/htf-instagram-discovery",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery",
+      "productUrl": "https://apify.com/apifmcpfactory/htf-instagram-discovery"
+    },
+    {
+      "name": "food-venue-review",
+      "title": "UK Food Venue Finder & Hygiene Review",
+      "actor": "apifmcpfactory/food-venue-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review",
+      "productUrl": "https://apify.com/apifmcpfactory/food-venue-review"
+    },
+    {
+      "name": "employer-job-change-monitor",
+      "title": "Employer Job Change Monitor",
+      "actor": "apifmcpfactory/employer-job-change-monitor",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
+      "productUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
+    },
+    {
+      "name": "legal-entity-identity-review",
+      "title": "Legal Entity Identity Review",
+      "actor": "apifmcpfactory/legal-entity-identity-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review",
+      "productUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review"
+    },
+    {
+      "name": "website-business-contact-review",
+      "title": "Website Business Contact Review",
+      "actor": "apifmcpfactory/website-business-contact-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review",
+      "productUrl": "https://apify.com/apifmcpfactory/website-business-contact-review"
+    }
+  ]
+}

@@ -21,7 +21,9 @@ Actor execution and applicable platform usage can be charged to the account you 
 
 ## What this repository contains
 
-This repository provides documentation and connection examples for hosted products. It does not contain the implementation source for the Apify Actors or a separate HTF MCP server.
+This repository provides documentation and connection examples for hosted products. The [HTF Actor MCP Launcher](launcher/README.md) adds executable source for selecting these products, generating native MCP configurations and starting Apify's official stdio runtime.
+
+The [MIT license](launcher/LICENSE) applies only to the `launcher/` directory. It does not relicense other repository content or the hosted Actors. Actor business logic remains hosted on Apify.
 
 The per-product guides record the scope and date of MCP discovery checks. A successful initialization and tool listing establishes discoverability; it does not establish execution correctness or compatibility with every client. Refer to [Apify's MCP documentation](https://docs.apify.com/mcp) for current client setup details.
 
