@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-eu-vat-validator": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator"
+    }
+  }
+}

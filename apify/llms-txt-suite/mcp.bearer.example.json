@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-llms-txt-suite": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

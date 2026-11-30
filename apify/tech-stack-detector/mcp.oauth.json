@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-tech-stack-detector": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-food-venue-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

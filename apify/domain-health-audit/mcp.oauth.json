@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-domain-health-audit": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit"
+    }
+  }
+}

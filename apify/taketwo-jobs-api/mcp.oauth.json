@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-taketwo-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api"
+    }
+  }
+}

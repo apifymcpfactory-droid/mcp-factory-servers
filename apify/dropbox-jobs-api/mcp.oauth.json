@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-dropbox-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api"
+    }
+  }
+}

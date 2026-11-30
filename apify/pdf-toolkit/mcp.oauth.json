@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-pdf-toolkit": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+    }
+  }
+}

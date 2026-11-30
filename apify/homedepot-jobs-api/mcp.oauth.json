@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-homedepot-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api"
+    }
+  }
+}

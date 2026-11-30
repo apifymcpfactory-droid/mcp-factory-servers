@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-teleperformancebenelux-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-wellsfargo-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api"
+    }
+  }
+}

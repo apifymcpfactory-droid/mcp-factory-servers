@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-iban-validator": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-accenture-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "generatedAt": "2026-11-30T13:10:56.478Z",
+  "publisher": "HTF Agentic",
+  "inventoryVerifiedAt": "2026-11-30T13:06:33.413Z",
+  "documentationOnly": true,
+  "products": [
+    {
+      "actor": "apifmcpfactory/tech-stack-detector",
+      "slug": "tech-stack-detector",
+      "title": "Website Technology Detector: Tech Stack Scanner",
+      "description": "Identify website technology signals, including content systems, ecommerce platforms, analytics and frameworks, to support lead qualification and website research.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/tech-stack-detector",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/tech-stack-detector.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector",
+      "documentationPath": "apify/tech-stack-detector/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:06:57.793Z",
+        "expectedTool": "apifmcpfactory--tech-stack-detector",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/eu-vat-validator",
+      "slug": "eu-vat-validator",
+      "title": "EU VAT Validator (VIES): Verify & Bulk-Check VAT IDs",
+      "description": "Check EU VAT numbers using VIES and review validity and company information where the service returns it. Supports preparation of a customer or supplier VAT review.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/eu-vat-validator",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/eu-vat-validator.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+      "documentationPath": "apify/eu-vat-validator/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:06:57.057Z",
+        "expectedTool": "apifmcpfactory--eu-vat-validator",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/llms-txt-checker",
+      "slug": "llms-txt-checker",
+      "title": "llms.txt Checker: AI Search Readiness Audit",
+      "description": "Review a website's llms.txt, robots.txt crawler directives and sitemap, then use the reported findings to plan technical fixes. These checks do not guarantee inclusion in AI answers.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/llms-txt-checker",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/llms-txt-checker.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+      "documentationPath": "apify/llms-txt-checker/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:06:59.844Z",
+        "expectedTool": "apifmcpfactory--llms-txt-checker",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/llms-txt-generator",
+      "slug": "llms-txt-generator",
+      "title": "llms.txt Generator",
+      "description": "Prepare an llms.txt file from a website's public pages and metadata for review and publication on that site.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/llms-txt-generator",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/llms-txt-generator.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator",
+      "documentationPath": "apify/llms-txt-generator/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:01.692Z",
+        "expectedTool": "apifmcpfactory--llms-txt-generator",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/pdf-toolkit",
+      "slug": "pdf-toolkit",
+      "title": "PDF Toolkit: Merge, Split, Compress & Convert PDFs.",
+      "description": "Prepare PDF workflows for merging, splitting, compression, conversion, rotation and watermarking. Check the product's current input and processing limits before submitting files.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/pdf-toolkit",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "documentationPath": "apify/pdf-toolkit/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:01.322Z",
+        "expectedTool": "apifmcpfactory--pdf-toolkit",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/llms-txt-suite",
+      "slug": "llms-txt-suite",
+      "title": "llms.txt Checker, Generator & Monitor",
+      "description": "Generate, audit and monitor llms.txt for public website pages, with findings and a file you can review before publishing.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/llms-txt-suite",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "documentationPath": "apify/llms-txt-suite/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:01.327Z",
+        "expectedTool": "apifmcpfactory--llms-txt-suite",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/sanctions-screening",
+      "slug": "sanctions-screening",
+      "title": "Sanctions Screening Suite: OFAC, EU, UK, UN & PEP Watchlists",
+      "description": "Screen names against supported sanctions and watchlist sources, review possible matches, and use the product's monitoring and export options to support a documented screening workflow.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/sanctions-screening",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/sanctions-screening.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening",
+      "documentationPath": "apify/sanctions-screening/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:05.504Z",
+        "expectedTool": "apifmcpfactory--sanctions-screening",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/iban-validator",
+      "slug": "iban-validator",
+      "title": "IBAN Validator: Verify & Bulk-Check Bank IBANs",
+      "description": "Check IBAN structure and checksum in a customer or supplier list. A valid structure does not establish account ownership or confirm that a bank account exists.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/iban-validator",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/iban-validator.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator",
+      "documentationPath": "apify/iban-validator/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:03.763Z",
+        "expectedTool": "apifmcpfactory--iban-validator",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/email-domain-checker",
+      "slug": "email-domain-checker",
+      "title": "Email & Domain Auth Checker: MX, SPF, DKIM & DMARC",
+      "description": "Review DNS signals for email domains, including MX, SPF, DKIM and DMARC, together with supported address flags. These checks do not establish that a mailbox exists.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/email-domain-checker",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/email-domain-checker.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker",
+      "documentationPath": "apify/email-domain-checker/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:03.937Z",
+        "expectedTool": "apifmcpfactory--email-domain-checker",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/domain-health-audit",
+      "slug": "domain-health-audit",
+      "title": "Domain Health Audit: DNS, WHOIS, SSL, SPF, DKIM & DMARC",
+      "description": "Review domains for DNS, registration, certificate, HTTP and email-authentication issues, then inspect the reported findings and suggested fixes.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/domain-health-audit",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "documentationPath": "apify/domain-health-audit/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:07.501Z",
+        "expectedTool": "apifmcpfactory--domain-health-audit",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/jobs-api-all-sources",
+      "slug": "jobs-api-all-sources",
+      "title": "Jobs API — All Sources",
+      "description": "Collect structured job listings from supported careers platforms for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources",
+      "documentationPath": "apify/jobs-api-all-sources/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:07.547Z",
+        "expectedTool": "apifmcpfactory--jobs-api-all-sources",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/workday-jobs-api",
+      "slug": "workday-jobs-api",
+      "title": "Workday Jobs API - Careers Site Scraper & Hiring Feed",
+      "description": "Collect structured job listings from supported Workday careers sites for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/workday-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/workday-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api",
+      "documentationPath": "apify/workday-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:07.575Z",
+        "expectedTool": "apifmcpfactory--workday-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/accenture-jobs-api",
+      "slug": "accenture-jobs-api",
+      "title": "Accenture Jobs API + Report",
+      "description": "Collect published Accenture job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/accenture-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api",
+      "documentationPath": "apify/accenture-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:09.785Z",
+        "expectedTool": "apifmcpfactory--accenture-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/homedepot-jobs-api",
+      "slug": "homedepot-jobs-api",
+      "title": "Home Depot Jobs API",
+      "description": "Collect published The Home Depot job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/homedepot-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/homedepot-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api",
+      "documentationPath": "apify/homedepot-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:09.499Z",
+        "expectedTool": "apifmcpfactory--homedepot-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/target-jobs-api",
+      "slug": "target-jobs-api",
+      "title": "Target Jobs API + Report",
+      "description": "Collect published Target job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/target-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/target-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api",
+      "documentationPath": "apify/target-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:10.143Z",
+        "expectedTool": "apifmcpfactory--target-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/bankofamerica-jobs-api",
+      "slug": "bankofamerica-jobs-api",
+      "title": "Bank of America Jobs API",
+      "description": "Collect published Bank of America job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/bankofamerica-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api",
+      "documentationPath": "apify/bankofamerica-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:12.091Z",
+        "expectedTool": "apifmcpfactory--bankofamerica-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/lowes-jobs-api",
+      "slug": "lowes-jobs-api",
+      "title": "Lowe's Jobs API + Report",
+      "description": "Collect published Lowe's job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/lowes-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/lowes-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api",
+      "documentationPath": "apify/lowes-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:12.200Z",
+        "expectedTool": "apifmcpfactory--lowes-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/walmart-jobs-api",
+      "slug": "walmart-jobs-api",
+      "title": "Walmart Jobs API + Report",
+      "description": "Collect published Walmart job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/walmart-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/walmart-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api",
+      "documentationPath": "apify/walmart-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:11.849Z",
+        "expectedTool": "apifmcpfactory--walmart-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/ups-jobs-api",
+      "slug": "ups-jobs-api",
+      "title": "UPS Jobs API + Report",
+      "description": "Collect published UPS job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/ups-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/ups-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api",
+      "documentationPath": "apify/ups-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:14.122Z",
+        "expectedTool": "apifmcpfactory--ups-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/wellsfargo-jobs-api",
+      "slug": "wellsfargo-jobs-api",
+      "title": "Wells Fargo Jobs API",
+      "description": "Collect published Wells Fargo job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/wellsfargo-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api",
+      "documentationPath": "apify/wellsfargo-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:14.175Z",
+        "expectedTool": "apifmcpfactory--wellsfargo-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/teleperformancebenelux-jobs-api",
+      "slug": "teleperformancebenelux-jobs-api",
+      "title": "Teleperformance Benelux",
+      "description": "Collect published Teleperformance in the Benelux and Suriname job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/teleperformancebenelux-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api",
+      "documentationPath": "apify/teleperformancebenelux-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:14.312Z",
+        "expectedTool": "apifmcpfactory--teleperformancebenelux-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/twilio-jobs-api",
+      "slug": "twilio-jobs-api",
+      "title": "Twilio Jobs API + Report",
+      "description": "Collect published Twilio job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/twilio-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api",
+      "documentationPath": "apify/twilio-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:16.474Z",
+        "expectedTool": "apifmcpfactory--twilio-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/wise-jobs-api",
+      "slug": "wise-jobs-api",
+      "title": "Wise Jobs API + Report",
+      "description": "Collect published Wise job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/wise-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/wise-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api",
+      "documentationPath": "apify/wise-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:17.048Z",
+        "expectedTool": "apifmcpfactory--wise-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/tripadvisor-jobs-api",
+      "slug": "tripadvisor-jobs-api",
+      "title": "Tripadvisor Jobs API",
+      "description": "Collect published Tripadvisor job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/tripadvisor-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api",
+      "documentationPath": "apify/tripadvisor-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:16.106Z",
+        "expectedTool": "apifmcpfactory--tripadvisor-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/taketwo-jobs-api",
+      "slug": "taketwo-jobs-api",
+      "title": "Take-Two Jobs API + Report",
+      "description": "Collect published Take-Two job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/taketwo-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api",
+      "documentationPath": "apify/taketwo-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:18.504Z",
+        "expectedTool": "apifmcpfactory--taketwo-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/dropbox-jobs-api",
+      "slug": "dropbox-jobs-api",
+      "title": "Dropbox Jobs API + Report",
+      "description": "Collect published Dropbox job listings as structured data for hiring research, with the product's change-detection and report options.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/dropbox-jobs-api.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api",
+      "documentationPath": "apify/dropbox-jobs-api/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:20.405Z",
+        "expectedTool": "apifmcpfactory--dropbox-jobs-api",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/htf-instagram-discovery",
+      "slug": "htf-instagram-discovery",
+      "title": "Instagram Content Test Planner & Scraper",
+      "description": "Compare two public Instagram feeds, see the posts behind a format test and score three pairs after publishing. Preview supplier costs or reuse saved feeds.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery",
+      "documentationPath": "apify/htf-instagram-discovery/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:18.847Z",
+        "expectedTool": "apifmcpfactory--htf-instagram-discovery",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/food-venue-review",
+      "slug": "food-venue-review",
+      "title": "UK Food Venue Finder & Hygiene Review",
+      "description": "Compare food venue samples across UK council areas and recheck a shortlist against official inspection records.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/food-venue-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review",
+      "documentationPath": "apify/food-venue-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:22.395Z",
+        "expectedTool": "apifmcpfactory--food-venue-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/employer-job-change-monitor",
+      "slug": "employer-job-change-monitor",
+      "title": "Employer Job Change Monitor",
+      "description": "See which jobs from public Lever employer boards entered your saved search, changed, or need a source check.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
+      "documentationPath": "apify/employer-job-change-monitor/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:21.362Z",
+        "expectedTool": "apifmcpfactory--employer-job-change-monitor",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/legal-entity-identity-review",
+      "slug": "legal-entity-identity-review",
+      "title": "Legal Entity Identity Review",
+      "description": "Check legal names and countries against the open LEI registry, flag conflicting or ambiguous records, and preserve dated source evidence.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review",
+      "documentationPath": "apify/legal-entity-identity-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:22.893Z",
+        "expectedTool": "apifmcpfactory--legal-entity-identity-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/website-business-contact-review",
+      "slug": "website-business-contact-review",
+      "title": "Website Business Contact Review",
+      "description": "Find published organisation inboxes, telephone links and contact forms, with the page where each channel appeared.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/website-business-contact-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review",
+      "documentationPath": "apify/website-business-contact-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-11-30T13:07:25.916Z",
+        "expectedTool": "apifmcpfactory--website-business-contact-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    }
+  ]
+}

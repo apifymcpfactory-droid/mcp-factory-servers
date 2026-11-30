@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-bankofamerica-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-legal-entity-identity-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review"
+    }
+  }
+}

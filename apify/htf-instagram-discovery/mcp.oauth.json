@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-htf-instagram-discovery": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery"
+    }
+  }
+}

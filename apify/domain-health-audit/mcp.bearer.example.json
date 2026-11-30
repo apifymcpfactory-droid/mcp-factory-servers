@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-domain-health-audit": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

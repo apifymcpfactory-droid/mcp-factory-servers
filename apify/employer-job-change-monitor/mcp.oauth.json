@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-employer-job-change-monitor": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor"
+    }
+  }
+}

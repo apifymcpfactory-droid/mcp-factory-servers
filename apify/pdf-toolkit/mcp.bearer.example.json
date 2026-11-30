@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-pdf-toolkit": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

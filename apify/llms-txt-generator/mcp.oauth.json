@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-llms-txt-generator": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator"
+    }
+  }
+}

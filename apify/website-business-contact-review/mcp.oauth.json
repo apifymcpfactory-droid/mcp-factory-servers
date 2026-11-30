@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-website-business-contact-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review"
+    }
+  }
+}

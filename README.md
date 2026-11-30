@@ -1,83 +1,32 @@
-# MCP Factory: pay-per-use MCP tools for AI agents
+# HTF Agentic · Apify tools for AI workflows
 
-**MCP Factory** builds small, reliable, pay-per-use tools that AI agents can call over the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). Each tool runs as an [Apify Actor](https://apify.com/apifmcpfactory) and is exposed through Apify's hosted MCP server — no installation, no infrastructure, no subscription. Your agent calls the tool directly; usage bills through your Apify account at flat, transparent per-result prices.
+HTF Agentic publishes tools for website research, business checks, document processing and hiring workflows. Use them in the Apify Store or connect individual products to an MCP client through Apify's hosted service.
 
-## The tools
+[Browse our products on Apify](https://apify.com/apifmcpfactory) · [Howth Technology Factory](https://howthtechnologyfactory.pro/)
 
-### 🔍 Tech Stack Detector
+## Find the right connection
 
-Find out what any website is built with. Scans a list of URLs and identifies the technologies behind each site — CMS, ecommerce platform, web frameworks, analytics, CDN, web server, and more — using the open-source webappanalyzer fingerprint dataset (7,500+ technologies across 109 categories). A fast, affordable Wappalyzer / BuiltWith alternative at roughly **$5 per 1,000 sites**.
+[Open the complete Actor connection catalogue](apify/README.md) for product descriptions, direct Apify links, HTF guides and ready-to-adapt OAuth or Bearer-token configurations.
 
-- **MCP server URL:** `https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector`
-- **Apify Store:** [apify.com/apifmcpfactory/tech-stack-detector](https://apify.com/apifmcpfactory/tech-stack-detector)
-- **Try an example task:** [run it with sample input](https://apify.com/apifmcpfactory/tech-stack-detector/input)
-- **Details:** [tech-stack-detector/](tech-stack-detector/)
+Each connection selects one live Apify Actor. The catalogue currently documents 31 products. Choose the products needed for your task; you do not need to deploy another server.
 
-### 🧾 EU VAT Validator
+## Connect and use
 
-Validate EU VAT numbers in bulk against **VIES**, the European Commission's official VAT validation service — and get the official **consultation number** on every check as audit evidence for tax inspections. Bulk-safe with automatic retries, tolerant of messy input formats, **$5 per 1,000 validations flat**.
+1. Open the product's Apify page and check its current inputs, limitations and price.
+2. Use the product's remote MCP URL in a client that supports Streamable HTTP.
+3. Authorize your own Apify account with OAuth, or use a locally protected API token where your client supports custom headers.
+4. Discover the live tool schema, prepare your inputs and review the proposed run before execution.
 
-- **MCP server URL:** `https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator`
-- **Apify Store:** [apify.com/apifmcpfactory/eu-vat-validator](https://apify.com/apifmcpfactory/eu-vat-validator)
-- **Try an example task:** [run it with sample input](https://apify.com/apifmcpfactory/eu-vat-validator/input)
-- **Details:** [eu-vat-validator/](eu-vat-validator/)
+Actor execution and applicable platform usage can be charged to the account you authorize. Directory listings and these configuration files do not include free Actor usage. Keep credentials out of shared configurations, repositories and support requests.
 
-### 🤖 llms.txt Checker
+## What this repository contains
 
-A complete **AI readiness audit** for any website in one pass: checks **llms.txt**, **llms-full.txt**, **robots.txt AI-crawler policy** (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, Bytespider), and **sitemap.xml**, then returns a **0–100 AI readiness score** with a plain-English list of exactly what to fix. **~$5 per 1,000 sites.**
+This repository provides documentation and connection examples for hosted products. It does not contain the implementation source for the Apify Actors or a separate HTF MCP server.
 
-- **MCP server URL:** `https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker`
-- **Apify Store:** [apify.com/apifmcpfactory/llms-txt-checker](https://apify.com/apifmcpfactory/llms-txt-checker)
-- **Try an example task:** [run it with sample input](https://apify.com/apifmcpfactory/llms-txt-checker/input)
-- **Details:** [llms-txt-checker/](llms-txt-checker/)
+The per-product guides record the scope and date of MCP discovery checks. A successful initialization and tool listing establishes discoverability; it does not establish execution correctness or compatibility with every client. Refer to [Apify's MCP documentation](https://docs.apify.com/mcp) for current client setup details.
 
-## Connect all three tools at once
+## Get help
 
-One MCP server URL exposes any combination of tools. To give your agent the full MCP Factory toolkit:
+Use the Issues tab on the relevant Apify product page for product support. Each connection guide links directly to that page and its corresponding HTF guide.
 
-```
-https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector,apifmcpfactory/eu-vat-validator,apifmcpfactory/llms-txt-checker
-```
-
-**Claude Desktop** (`claude_desktop_config.json`):
-
-```json
-{
-    "mcpServers": {
-        "mcp-factory": {
-            "command": "npx",
-            "args": [
-                "mcp-remote",
-                "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector,apifmcpfactory/eu-vat-validator,apifmcpfactory/llms-txt-checker",
-                "--header",
-                "Authorization: Bearer YOUR_APIFY_TOKEN"
-            ]
-        }
-    }
-}
-```
-
-**Cursor** (`.cursor/mcp.json`):
-
-```json
-{
-    "mcpServers": {
-        "mcp-factory": {
-            "url": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector,apifmcpfactory/eu-vat-validator,apifmcpfactory/llms-txt-checker",
-            "headers": {
-                "Authorization": "Bearer YOUR_APIFY_TOKEN"
-            }
-        }
-    }
-}
-```
-
-Replace `YOUR_APIFY_TOKEN` with your API token from [Apify Console](https://console.apify.com/settings/integrations). New Apify accounts include free monthly usage credit, so you can try every tool before paying anything.
-
-## How pricing works
-
-Every tool is **pay-per-event**: a small flat fee per run plus a flat fee per result. No subscriptions, no tiers, no minimums. Usage is billed through the Apify account whose token your agent uses — you can see every run, result, and charge in [Apify Console](https://console.apify.com).
-
-## About
-
-MCP Factory publishes on the Apify platform as [apifmcpfactory](https://apify.com/apifmcpfactory). Each tool is designed around the same principles: one clear job, bulk-safe execution (one output row per input, always), honest pricing, and output an AI agent can use without post-processing.
+HTF Agentic is the product publisher identity used by [Howth Technology Factory](https://howthtechnologyfactory.pro/).

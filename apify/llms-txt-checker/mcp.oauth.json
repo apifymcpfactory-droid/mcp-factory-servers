@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-llms-txt-checker": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker"
+    }
+  }
+}

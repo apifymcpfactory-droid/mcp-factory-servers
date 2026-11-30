@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-email-domain-checker": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker"
+    }
+  }
+}

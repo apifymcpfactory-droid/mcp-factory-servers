@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-walmart-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

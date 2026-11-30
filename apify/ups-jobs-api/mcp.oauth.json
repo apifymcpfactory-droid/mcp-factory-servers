@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-ups-jobs-api": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api"
+    }
+  }
+}

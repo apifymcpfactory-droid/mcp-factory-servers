@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-sanctions-screening": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}
