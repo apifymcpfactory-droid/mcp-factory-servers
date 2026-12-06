@@ -6,6 +6,10 @@ Combine named Greenhouse, Lever and Ashby boards into one feed with per-board co
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/career-board-feed) · [HTF product guide](https://howthtechnologyfactory.pro/products/career-board-feed.html)
 
+## Evaluate the workflow
+
+[Replay a partial job-feed import](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-career-feed-001&utm_content=github-career-feed-replay-01#career-feed-replay). The fictional three-board example shows when to retain earlier records and how an incomplete import is handled. Run it in the browser or download the JSON and JavaScript.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:

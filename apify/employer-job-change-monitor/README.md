@@ -6,6 +6,10 @@ See which jobs from public Lever employer boards entered your saved search, chan
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/employer-job-change-monitor) · [HTF product guide](https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html)
 
+## Evaluate the workflow
+
+[See the saved Lever comparison](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-lever-compare-001&utm_content=github-lever-compare-01#hiring). The guide explains how to interpret a changed or missing role and points to a dated two-board report.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:

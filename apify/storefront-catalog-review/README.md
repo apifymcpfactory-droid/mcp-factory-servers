@@ -6,6 +6,10 @@ Review public Shopify and WooCommerce prices and availability with source and cu
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/storefront-catalog-review) · [HTF product guide](https://howthtechnologyfactory.pro/products/storefront-catalog-review.html)
 
+## Evaluate the workflow
+
+[See the post-promotion checklist and saved demos](https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-storefront-drift-001&utm_content=github-storefront-promotion-01#agent-preview). Use the separate Shopify and WooCommerce examples to check whether the report covers the price, currency and availability fields your team needs.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:

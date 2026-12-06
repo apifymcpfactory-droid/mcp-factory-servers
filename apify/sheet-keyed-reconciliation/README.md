@@ -6,6 +6,10 @@ Preview Google Sheets changes by SKU, verify approved writes, and export the rev
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation) · [HTF product guide](https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html)
 
+## Evaluate the workflow
+
+[Inspect the four-cell supplier preview](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheet-approval-01#agent-sample). The downloadable fictional CSV shows the old and proposed values by SKU. The guide explains which key-value outputs an agent should open after an authorised sample run.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
