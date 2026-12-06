@@ -1,6 +1,6 @@
 # HTF Agentic · Apify tools for AI workflows
 
-HTF Agentic publishes tools for website research, business checks, document processing and hiring workflows. Use them in the Apify Store or connect individual products to an MCP client through Apify's hosted service.
+HTF Agentic publishes tools for website research, business checks, document processing and hiring workflows. Use them in the Apify Store or connect individual products to an MCP client through Apify's hosted Model Context Protocol (MCP) server.
 
 [Browse our products on Apify](https://apify.com/apifmcpfactory) · [Howth Technology Factory](https://howthtechnologyfactory.pro/)
 
