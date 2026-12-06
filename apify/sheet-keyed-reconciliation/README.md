@@ -8,7 +8,7 @@ Preview Google Sheets changes by SKU, verify approved writes, and export the rev
 
 ## Evaluate the workflow
 
-[Inspect the four-cell supplier preview](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheet-approval-01#agent-sample). The downloadable fictional CSV shows the old and proposed values by SKU. The guide explains which key-value outputs an agent should open after an authorised sample run.
+[Inspect the four-cell supplier preview](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheet-approval-01#sheet-preview-example). The page shows the current and proposed values by SKU and links to the downloadable fictional CSV.
 
 ## Connect
 
@@ -47,12 +47,10 @@ If your client supports custom headers, an Apify API token can be used instead. 
 
 ## First useful result
 
-1. Open the Apify product page above and check its current inputs, limits and pricing.
-2. Connect and let your client discover the selected Actor's live tool schema.
-3. Supply inputs appropriate to the task described above. Ask the client to show the proposed inputs and explain any billable action before execution.
-4. Inspect the returned result and the run in your Apify account. Follow the product documentation for its output format and interpretation.
-
-A useful starting request is: “Inspect the schema for Google Sheets Keyed Reconciliation, explain the required inputs, and help me prepare one bounded run. Show the inputs for my review before running it.”
+1. Open the [live input reference](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema) and [Apify pricing](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing). Check the rate for your account before authorising a run.
+2. Connect and let your client discover the Actor's live tool schema. Prepare the fictional preview with `{"mode":"sample"}`. The sample needs no Google credentials and makes no workbook changes.
+3. After a successful run, open `CHANGES.csv` in the same run's key-value store. For an API client, read `defaultKeyValueStoreId` from the [run metadata](https://docs.apify.com/api/v2/actor-run-get) and use it to [retrieve the saved record](https://docs.apify.com/api/v2/key-value-store-record-get).
+4. Expect four proposed cell changes across one updated SKU and one new SKU. The sample leaves the default dataset empty. Use the saved CSV to verify the result before deciding whether to test with a workbook you control.
 
 The discovery check reported these input field names: `mode`, `publishedCsvUrl`, `exportDataset`, `spreadsheetId`, `sheetId`, `keyColumn`, `rows`, `columns`, `records`, `datasetId`, `approval`, `googleAccessToken`, `googleServiceAccount`, `waitSecs`. Query the live schema for types, required values and current limits.
 
