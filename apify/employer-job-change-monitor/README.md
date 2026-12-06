@@ -10,6 +10,18 @@ See which jobs from public Lever employer boards entered your saved search, chan
 
 [See the saved Lever comparison](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-lever-compare-001&utm_content=github-lever-compare-01#hiring). The guide explains how to interpret a changed or missing role and points to a dated two-board report.
 
+## Try a fixed two-board review
+
+Choose two published Lever boards your team is entitled to monitor. Enter each board as `global:site` or `eu:site`. Keep the same board list and keyword, location and workplace filters for every comparison.
+
+1. Run once without `previousStoreId` to establish a baseline.
+2. On the next review day, select the baseline run's key-value store as `previousStoreId`. Your Apify account needs read access to that store.
+3. Review changed fields and check source postings for missing roles before changing your own list. Compare this with the manual check your team does today.
+
+The saved two-board example shows 117 postings unchanged on the repeat check. A zero-change result is useful when it tells the reviewer that a fresh comparison was completed. Four completed reports would incur **$0.48 in report charges at the published base rate**. Each report must contain postings from at least one readable board. Check your account's rate and applicable platform charges before running.
+
+[View current Apify pricing](https://apify.com/apifmcpfactory/employer-job-change-monitor#pricing)
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
@@ -58,7 +70,7 @@ The discovery check reported these input field names: `boards`, `keyword`, `loca
 
 ## Costs and data
 
-Connecting through this configuration does not include free Actor usage. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
+Connecting does not start an Actor run. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
 
 Requests and inputs go to Apify and are processed by the selected Actor. This is a hosted connection, not local-only processing. Use inputs you are entitled to process and review the product's stated data-handling limits.
 
