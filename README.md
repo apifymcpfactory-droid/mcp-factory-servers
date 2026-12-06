@@ -4,6 +4,15 @@ HTF Agentic publishes tools for website research, business checks, document proc
 
 [Browse our products on Apify](https://apify.com/apifmcpfactory) · [Howth Technology Factory](https://howthtechnologyfactory.pro/)
 
+## Try a worked example
+
+Open any of these examples without an Apify account. Each points to its product and current Apify pricing.
+
+- [Check a promotion across storefronts](https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-storefront-drift-001&utm_content=github-readme-storefront-worksheet-01) — Download the worksheet and check one matching variant across authorised stores.
+- [Approve supplier spreadsheet changes](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-readme-sheet-preview-01#agent-sample) — Inspect a four-cell example before choosing which changes to apply.
+- [Keep existing jobs through an incomplete refresh](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-career-feed-001&utm_content=github-readme-career-replay-01#career-feed-replay) — Run a fictional replay and see how the importer handles an incomplete result.
+- [Review changes on a fixed Lever shortlist](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-lever-compare-001&utm_content=github-readme-lever-review-01#hiring) — See how a reviewer checks specific posting changes and incomplete source coverage.
+
 ## Find the right connection
 
 [Open the complete Actor connection catalogue](apify/README.md) for product descriptions, direct Apify links, HTF guides and ready-to-adapt OAuth or Bearer-token configurations.
