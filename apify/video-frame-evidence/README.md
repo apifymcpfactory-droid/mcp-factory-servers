@@ -4,7 +4,13 @@ Published by **HTF Agentic**.
 
 Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps.
 
-[Open the product on Apify](https://apify.com/apifmcpfactory/video-frame-evidence) · [HTF product guide](https://howthtechnologyfactory.pro/products/video-frame-evidence.html)
+[See current Apify pricing](https://apify.com/apifmcpfactory/video-frame-evidence/pricing) · [HTF product guide](https://howthtechnologyfactory.pro/products/video-frame-evidence.html)
+
+## See the result before connecting
+
+[Open the saved WebM cue example](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-video-frame-001&utm_content=github-video-frame-cue-01#video-frame-cue-review) without signing in or running the Actor. At the 500 ms cue in the synthetic sample, the visible frame started at 250 ms and the next frame started at 750 ms.
+
+Use the saved example to decide whether you need both displayed timestamps beside the cue and a source fingerprint in the same handoff. A buyer-funded test starts with one authorised WebM and one cue.
 
 ## Connect
 
@@ -43,7 +49,7 @@ If your client supports custom headers, an Apify API token can be used instead. 
 
 ## First useful result
 
-1. Open the Apify product page above and check its current inputs, limits and pricing.
+1. Check the Actor documentation for current inputs and limits, and open the pricing page above.
 2. Connect and let your client discover the selected Actor's live tool schema.
 3. Supply inputs appropriate to the task described above. Ask the client to show the proposed inputs and explain any billable action before execution.
 4. Inspect the returned result and the run in your Apify account. Follow the product documentation for its output format and interpretation.
@@ -66,7 +72,7 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 
 ## Documentation and support
 
-- [Product documentation and pricing](https://apify.com/apifmcpfactory/video-frame-evidence)
+- [Actor documentation](https://apify.com/apifmcpfactory/video-frame-evidence)
 - [HTF guide](https://howthtechnologyfactory.pro/products/video-frame-evidence.html)
 - [Product support](https://apify.com/apifmcpfactory/video-frame-evidence/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)
