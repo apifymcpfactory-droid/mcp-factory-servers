@@ -6,6 +6,10 @@ Check legal names and countries against the open LEI registry, flag conflicting 
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/legal-entity-identity-review) · [HTF product guide](https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html)
 
+## Evaluate a supplier registry check
+
+[Open the public GLEIF input and source record](https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-lei-agent-001&utm_content=github-lei-public-input-01#public-registry-example). The example uses GLEIF's own LEI and legal name. Start by reading the input and source. If an authorised trial is useful, review the [current Apify pricing](https://apify.com/apifmcpfactory/legal-entity-identity-review/pricing) and obtain approval for the scope and maximum charge before running. A human reviewer owns the vendor decision and any name or country mismatch.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
@@ -66,7 +70,8 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 
 ## Documentation and support
 
-- [Product documentation and pricing](https://apify.com/apifmcpfactory/legal-entity-identity-review)
+- [Product documentation](https://apify.com/apifmcpfactory/legal-entity-identity-review)
+- [Current Apify pricing](https://apify.com/apifmcpfactory/legal-entity-identity-review/pricing)
 - [HTF guide](https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html)
 - [Product support](https://apify.com/apifmcpfactory/legal-entity-identity-review/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)

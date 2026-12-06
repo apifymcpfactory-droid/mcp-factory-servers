@@ -6,6 +6,10 @@ Generate, audit and monitor llms.txt for public website pages, with findings and
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/llms-txt-suite) · [HTF product guide](https://howthtechnologyfactory.pro/products/llms-txt-suite.html)
 
+## Evaluate a website release check
+
+[Read the studio guide for a before-and-after check](https://howthtechnologyfactory.pro/products/llms-txt-suite.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-llms-release-001&utm_content=github-llms-release-check-01#apify-pricing). Start with the [prefilled public audit](https://apify.com/apifmcpfactory/llms-txt-suite/examples/check-a-public-llms-txt-before-release), which uses the studio's public site and samples its links. To compare a site you manage, save a Monitor baseline before the change and run it again afterwards. [Review current Apify pricing](https://apify.com/apifmcpfactory/llms-txt-suite/pricing) and the memory-based start charge before approving any run.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
@@ -66,7 +70,8 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 
 ## Documentation and support
 
-- [Product documentation and pricing](https://apify.com/apifmcpfactory/llms-txt-suite)
+- [Product documentation](https://apify.com/apifmcpfactory/llms-txt-suite)
+- [Current Apify pricing](https://apify.com/apifmcpfactory/llms-txt-suite/pricing)
 - [HTF guide](https://howthtechnologyfactory.pro/products/llms-txt-suite.html)
 - [Product support](https://apify.com/apifmcpfactory/llms-txt-suite/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)

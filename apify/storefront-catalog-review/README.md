@@ -86,7 +86,8 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 
 ## Documentation and support
 
-- [Product documentation and pricing](https://apify.com/apifmcpfactory/storefront-catalog-review)
+- [Product documentation](https://apify.com/apifmcpfactory/storefront-catalog-review)
+- [Current Apify pricing](https://apify.com/apifmcpfactory/storefront-catalog-review/pricing)
 - [HTF guide](https://howthtechnologyfactory.pro/products/storefront-catalog-review.html)
 - [Product support](https://apify.com/apifmcpfactory/storefront-catalog-review/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)
