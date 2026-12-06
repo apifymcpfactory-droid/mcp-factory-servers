@@ -20,7 +20,7 @@ Choose two published Lever boards your team is entitled to monitor. Enter each b
 
 The saved two-board example shows 117 postings unchanged on the repeat check. A zero-change result is useful when it tells the reviewer that a fresh comparison was completed. Four completed reports would incur **$0.48 in report charges at the published base rate**. Each report must contain postings from at least one readable board. Check your account's rate and applicable platform charges before running.
 
-[View current Apify pricing](https://apify.com/apifmcpfactory/employer-job-change-monitor#pricing)
+[Open the prefilled two-board baseline on Apify](https://apify.com/apifmcpfactory/employer-job-change-monitor/examples/save-two-lever-boards-as-a-job-baseline) · [View current Apify pricing](https://apify.com/apifmcpfactory/employer-job-change-monitor#pricing)
 
 ## Connect
 
