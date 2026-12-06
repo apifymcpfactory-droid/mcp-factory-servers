@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-job-search-eligibility-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-trending-now-region-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-company-profile-evidence-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

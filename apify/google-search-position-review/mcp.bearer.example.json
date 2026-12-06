@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-google-search-position-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

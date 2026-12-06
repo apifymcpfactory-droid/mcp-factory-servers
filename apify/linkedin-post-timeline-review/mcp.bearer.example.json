@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-linkedin-post-timeline-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

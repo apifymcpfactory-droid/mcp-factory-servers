@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-sheet-keyed-reconciliation": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation"
+    }
+  }
+}

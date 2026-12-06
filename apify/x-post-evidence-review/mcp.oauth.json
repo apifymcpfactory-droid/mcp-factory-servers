@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-x-post-evidence-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review"
+    }
+  }
+}

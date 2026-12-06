@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-tiktok-discovery-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

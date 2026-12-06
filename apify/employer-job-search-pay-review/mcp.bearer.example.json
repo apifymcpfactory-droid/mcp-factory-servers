@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-employer-job-search-pay-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

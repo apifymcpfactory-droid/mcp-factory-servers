@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-tiktok-comment-question-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"
+    }
+  }
+}

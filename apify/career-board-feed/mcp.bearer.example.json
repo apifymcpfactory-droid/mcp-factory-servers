@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-career-board-feed": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

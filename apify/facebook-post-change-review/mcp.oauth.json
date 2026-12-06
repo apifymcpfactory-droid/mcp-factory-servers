@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-facebook-post-change-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review"
+    }
+  }
+}

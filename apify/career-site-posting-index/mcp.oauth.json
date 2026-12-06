@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-career-site-posting-index": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index"
+    }
+  }
+}

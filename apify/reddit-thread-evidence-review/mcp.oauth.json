@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-reddit-thread-evidence-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-youtube-video-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review"
+    }
+  }
+}

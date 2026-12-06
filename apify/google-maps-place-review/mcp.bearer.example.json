@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-google-maps-place-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-linkedin-profile-evidence-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review"
+    }
+  }
+}

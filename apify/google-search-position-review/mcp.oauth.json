@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-google-search-position-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-meta-ad-change-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

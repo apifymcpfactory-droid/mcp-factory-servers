@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T13:10:56.478Z",
+  "generatedAt": "2026-12-06T13:20:43.863Z",
   "publisher": "HTF Agentic",
-  "inventoryVerifiedAt": "2026-11-30T13:06:33.413Z",
+  "inventoryVerifiedAt": "2026-12-06T09:56:00.713Z",
   "documentationOnly": true,
   "products": [
     {
       "actor": "apifmcpfactory/tech-stack-detector",
       "slug": "tech-stack-detector",
-      "title": "Website Technology Detector: Tech Stack Scanner",
+      "title": "Website Technology Detector",
       "description": "Identify website technology signals, including content systems, ecommerce platforms, analytics and frameworks, to support lead qualification and website research.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/tech-stack-detector",
@@ -16,7 +16,7 @@
       "documentationPath": "apify/tech-stack-detector/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:06:57.793Z",
+        "checkedAt": "2026-12-06T11:11:50.016Z",
         "expectedTool": "apifmcpfactory--tech-stack-detector",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -25,7 +25,7 @@
     {
       "actor": "apifmcpfactory/eu-vat-validator",
       "slug": "eu-vat-validator",
-      "title": "EU VAT Validator (VIES): Verify & Bulk-Check VAT IDs",
+      "title": "EU VAT Validator",
       "description": "Check EU VAT numbers using VIES and review validity and company information where the service returns it. Supports preparation of a customer or supplier VAT review.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/eu-vat-validator",
@@ -34,7 +34,7 @@
       "documentationPath": "apify/eu-vat-validator/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:06:57.057Z",
+        "checkedAt": "2026-12-06T11:11:49.758Z",
         "expectedTool": "apifmcpfactory--eu-vat-validator",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -43,7 +43,7 @@
     {
       "actor": "apifmcpfactory/llms-txt-checker",
       "slug": "llms-txt-checker",
-      "title": "llms.txt Checker: AI Search Readiness Audit",
+      "title": "llms.txt Checker",
       "description": "Review a website's llms.txt, robots.txt crawler directives and sitemap, then use the reported findings to plan technical fixes. These checks do not guarantee inclusion in AI answers.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/llms-txt-checker",
@@ -52,7 +52,7 @@
       "documentationPath": "apify/llms-txt-checker/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:06:59.844Z",
+        "checkedAt": "2026-12-06T11:11:49.929Z",
         "expectedTool": "apifmcpfactory--llms-txt-checker",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -70,7 +70,7 @@
       "documentationPath": "apify/llms-txt-generator/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:01.692Z",
+        "checkedAt": "2026-12-06T11:11:50.380Z",
         "expectedTool": "apifmcpfactory--llms-txt-generator",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -79,7 +79,7 @@
     {
       "actor": "apifmcpfactory/pdf-toolkit",
       "slug": "pdf-toolkit",
-      "title": "PDF Toolkit: Merge, Split, Compress & Convert PDFs.",
+      "title": "PDF Toolkit",
       "description": "Prepare PDF workflows for merging, splitting, compression, conversion, rotation and watermarking. Check the product's current input and processing limits before submitting files.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/pdf-toolkit",
@@ -88,7 +88,7 @@
       "documentationPath": "apify/pdf-toolkit/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:01.322Z",
+        "checkedAt": "2026-12-06T11:11:50.800Z",
         "expectedTool": "apifmcpfactory--pdf-toolkit",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -106,7 +106,7 @@
       "documentationPath": "apify/llms-txt-suite/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:01.327Z",
+        "checkedAt": "2026-12-06T11:11:50.690Z",
         "expectedTool": "apifmcpfactory--llms-txt-suite",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -115,7 +115,7 @@
     {
       "actor": "apifmcpfactory/sanctions-screening",
       "slug": "sanctions-screening",
-      "title": "Sanctions Screening Suite: OFAC, EU, UK, UN & PEP Watchlists",
+      "title": "Sanctions Screening",
       "description": "Screen names against supported sanctions and watchlist sources, review possible matches, and use the product's monitoring and export options to support a documented screening workflow.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/sanctions-screening",
@@ -124,7 +124,7 @@
       "documentationPath": "apify/sanctions-screening/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:05.504Z",
+        "checkedAt": "2026-12-06T11:11:51.899Z",
         "expectedTool": "apifmcpfactory--sanctions-screening",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -133,7 +133,7 @@
     {
       "actor": "apifmcpfactory/iban-validator",
       "slug": "iban-validator",
-      "title": "IBAN Validator: Verify & Bulk-Check Bank IBANs",
+      "title": "IBAN Validator",
       "description": "Check IBAN structure and checksum in a customer or supplier list. A valid structure does not establish account ownership or confirm that a bank account exists.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/iban-validator",
@@ -142,7 +142,7 @@
       "documentationPath": "apify/iban-validator/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:03.763Z",
+        "checkedAt": "2026-12-06T11:11:51.324Z",
         "expectedTool": "apifmcpfactory--iban-validator",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -151,7 +151,7 @@
     {
       "actor": "apifmcpfactory/email-domain-checker",
       "slug": "email-domain-checker",
-      "title": "Email & Domain Auth Checker: MX, SPF, DKIM & DMARC",
+      "title": "Email & Domain Auth Checker",
       "description": "Review DNS signals for email domains, including MX, SPF, DKIM and DMARC, together with supported address flags. These checks do not establish that a mailbox exists.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/email-domain-checker",
@@ -160,7 +160,7 @@
       "documentationPath": "apify/email-domain-checker/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:03.937Z",
+        "checkedAt": "2026-12-06T11:11:51.364Z",
         "expectedTool": "apifmcpfactory--email-domain-checker",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -169,7 +169,7 @@
     {
       "actor": "apifmcpfactory/domain-health-audit",
       "slug": "domain-health-audit",
-      "title": "Domain Health Audit: DNS, WHOIS, SSL, SPF, DKIM & DMARC",
+      "title": "Domain Health Audit",
       "description": "Review domains for DNS, registration, certificate, HTTP and email-authentication issues, then inspect the reported findings and suggested fixes.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/domain-health-audit",
@@ -178,7 +178,7 @@
       "documentationPath": "apify/domain-health-audit/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:07.501Z",
+        "checkedAt": "2026-12-06T11:11:52.693Z",
         "expectedTool": "apifmcpfactory--domain-health-audit",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -187,7 +187,7 @@
     {
       "actor": "apifmcpfactory/jobs-api-all-sources",
       "slug": "jobs-api-all-sources",
-      "title": "Jobs API — All Sources",
+      "title": "Jobs API - All Sources",
       "description": "Collect structured job listings from supported careers platforms for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
@@ -196,7 +196,7 @@
       "documentationPath": "apify/jobs-api-all-sources/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:07.547Z",
+        "checkedAt": "2026-12-06T11:11:52.653Z",
         "expectedTool": "apifmcpfactory--jobs-api-all-sources",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -205,7 +205,7 @@
     {
       "actor": "apifmcpfactory/workday-jobs-api",
       "slug": "workday-jobs-api",
-      "title": "Workday Jobs API - Careers Site Scraper & Hiring Feed",
+      "title": "Workday Jobs API",
       "description": "Collect structured job listings from supported Workday careers sites for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/workday-jobs-api",
@@ -214,7 +214,7 @@
       "documentationPath": "apify/workday-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:07.575Z",
+        "checkedAt": "2026-12-06T11:11:52.626Z",
         "expectedTool": "apifmcpfactory--workday-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -223,7 +223,7 @@
     {
       "actor": "apifmcpfactory/accenture-jobs-api",
       "slug": "accenture-jobs-api",
-      "title": "Accenture Jobs API + Report",
+      "title": "Accenture Jobs API",
       "description": "Collect published Accenture job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/accenture-jobs-api",
@@ -232,7 +232,7 @@
       "documentationPath": "apify/accenture-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:09.785Z",
+        "checkedAt": "2026-12-06T11:11:53.505Z",
         "expectedTool": "apifmcpfactory--accenture-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -250,7 +250,7 @@
       "documentationPath": "apify/homedepot-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:09.499Z",
+        "checkedAt": "2026-12-06T11:11:53.360Z",
         "expectedTool": "apifmcpfactory--homedepot-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -259,7 +259,7 @@
     {
       "actor": "apifmcpfactory/target-jobs-api",
       "slug": "target-jobs-api",
-      "title": "Target Jobs API + Report",
+      "title": "Target Jobs API",
       "description": "Collect published Target job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/target-jobs-api",
@@ -268,7 +268,7 @@
       "documentationPath": "apify/target-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:10.143Z",
+        "checkedAt": "2026-12-06T11:11:53.415Z",
         "expectedTool": "apifmcpfactory--target-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -286,7 +286,7 @@
       "documentationPath": "apify/bankofamerica-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:12.091Z",
+        "checkedAt": "2026-12-06T11:11:54.287Z",
         "expectedTool": "apifmcpfactory--bankofamerica-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -295,7 +295,7 @@
     {
       "actor": "apifmcpfactory/lowes-jobs-api",
       "slug": "lowes-jobs-api",
-      "title": "Lowe's Jobs API + Report",
+      "title": "Lowe's Jobs API",
       "description": "Collect published Lowe's job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/lowes-jobs-api",
@@ -304,7 +304,7 @@
       "documentationPath": "apify/lowes-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:12.200Z",
+        "checkedAt": "2026-12-06T11:11:54.029Z",
         "expectedTool": "apifmcpfactory--lowes-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -313,7 +313,7 @@
     {
       "actor": "apifmcpfactory/walmart-jobs-api",
       "slug": "walmart-jobs-api",
-      "title": "Walmart Jobs API + Report",
+      "title": "Walmart Jobs API",
       "description": "Collect published Walmart job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/walmart-jobs-api",
@@ -322,7 +322,7 @@
       "documentationPath": "apify/walmart-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:11.849Z",
+        "checkedAt": "2026-12-06T11:11:54.394Z",
         "expectedTool": "apifmcpfactory--walmart-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -331,7 +331,7 @@
     {
       "actor": "apifmcpfactory/ups-jobs-api",
       "slug": "ups-jobs-api",
-      "title": "UPS Jobs API + Report",
+      "title": "UPS Jobs API",
       "description": "Collect published UPS job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/ups-jobs-api",
@@ -340,7 +340,7 @@
       "documentationPath": "apify/ups-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:14.122Z",
+        "checkedAt": "2026-12-06T11:11:54.908Z",
         "expectedTool": "apifmcpfactory--ups-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -358,7 +358,7 @@
       "documentationPath": "apify/wellsfargo-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:14.175Z",
+        "checkedAt": "2026-12-06T11:11:55.137Z",
         "expectedTool": "apifmcpfactory--wellsfargo-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -367,7 +367,7 @@
     {
       "actor": "apifmcpfactory/teleperformancebenelux-jobs-api",
       "slug": "teleperformancebenelux-jobs-api",
-      "title": "Teleperformance Benelux",
+      "title": "Teleperformance Jobs API",
       "description": "Collect published Teleperformance in the Benelux and Suriname job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
@@ -376,7 +376,7 @@
       "documentationPath": "apify/teleperformancebenelux-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:14.312Z",
+        "checkedAt": "2026-12-06T11:11:55.134Z",
         "expectedTool": "apifmcpfactory--teleperformancebenelux-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -385,7 +385,7 @@
     {
       "actor": "apifmcpfactory/twilio-jobs-api",
       "slug": "twilio-jobs-api",
-      "title": "Twilio Jobs API + Report",
+      "title": "Twilio Jobs API",
       "description": "Collect published Twilio job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/twilio-jobs-api",
@@ -394,7 +394,7 @@
       "documentationPath": "apify/twilio-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:16.474Z",
+        "checkedAt": "2026-12-06T11:11:55.978Z",
         "expectedTool": "apifmcpfactory--twilio-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -403,7 +403,7 @@
     {
       "actor": "apifmcpfactory/wise-jobs-api",
       "slug": "wise-jobs-api",
-      "title": "Wise Jobs API + Report",
+      "title": "Wise Jobs API",
       "description": "Collect published Wise job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/wise-jobs-api",
@@ -412,7 +412,7 @@
       "documentationPath": "apify/wise-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:17.048Z",
+        "checkedAt": "2026-12-06T11:11:55.658Z",
         "expectedTool": "apifmcpfactory--wise-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -430,7 +430,7 @@
       "documentationPath": "apify/tripadvisor-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:16.106Z",
+        "checkedAt": "2026-12-06T11:11:55.719Z",
         "expectedTool": "apifmcpfactory--tripadvisor-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -439,7 +439,7 @@
     {
       "actor": "apifmcpfactory/taketwo-jobs-api",
       "slug": "taketwo-jobs-api",
-      "title": "Take-Two Jobs API + Report",
+      "title": "Take-Two Jobs API",
       "description": "Collect published Take-Two job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
@@ -448,7 +448,7 @@
       "documentationPath": "apify/taketwo-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:18.504Z",
+        "checkedAt": "2026-12-06T11:11:56.479Z",
         "expectedTool": "apifmcpfactory--taketwo-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -457,7 +457,7 @@
     {
       "actor": "apifmcpfactory/dropbox-jobs-api",
       "slug": "dropbox-jobs-api",
-      "title": "Dropbox Jobs API + Report",
+      "title": "Dropbox Jobs API",
       "description": "Collect published Dropbox job listings as structured data for hiring research, with the product's change-detection and report options.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
@@ -466,7 +466,7 @@
       "documentationPath": "apify/dropbox-jobs-api/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:20.405Z",
+        "checkedAt": "2026-12-06T11:11:56.646Z",
         "expectedTool": "apifmcpfactory--dropbox-jobs-api",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -475,8 +475,8 @@
     {
       "actor": "apifmcpfactory/htf-instagram-discovery",
       "slug": "htf-instagram-discovery",
-      "title": "Instagram Content Test Planner & Scraper",
-      "description": "Compare two public Instagram feeds, see the posts behind a format test and score three pairs after publishing. Preview supplier costs or reuse saved feeds.",
+      "title": "Instagram Content Test Planner",
+      "description": "Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
@@ -484,7 +484,7 @@
       "documentationPath": "apify/htf-instagram-discovery/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:18.847Z",
+        "checkedAt": "2026-12-06T11:11:56.475Z",
         "expectedTool": "apifmcpfactory--htf-instagram-discovery",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
@@ -493,8 +493,8 @@
     {
       "actor": "apifmcpfactory/food-venue-review",
       "slug": "food-venue-review",
-      "title": "UK Food Venue Finder & Hygiene Review",
-      "description": "Compare food venue samples across UK council areas and recheck a shortlist against official inspection records.",
+      "title": "UK Food Venue Finder",
+      "description": "Compare UK food venue samples and recheck a shortlist against official hygiene inspection records.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/food-venue-review",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
@@ -502,8 +502,80 @@
       "documentationPath": "apify/food-venue-review/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:22.395Z",
+        "checkedAt": "2026-12-06T11:11:57.297Z",
         "expectedTool": "apifmcpfactory--food-venue-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/tiktok-discovery-review",
+      "slug": "tiktok-discovery-review",
+      "title": "TikTok Discovery Change Review",
+      "description": "Compare two dated TikTok samples, with engagement changes and original source links.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review",
+      "documentationPath": "apify/tiktok-discovery-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:57.117Z",
+        "expectedTool": "apifmcpfactory--tiktok-discovery-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/google-search-position-review",
+      "slug": "google-search-position-review",
+      "title": "Google Search Position Review",
+      "description": "Compare domain positions and leading landing pages across two comparable Google Search samples.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/google-search-position-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/google-search-position-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review",
+      "documentationPath": "apify/google-search-position-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:57.114Z",
+        "expectedTool": "apifmcpfactory--google-search-position-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/facebook-post-change-review",
+      "slug": "facebook-post-change-review",
+      "title": "Facebook Page Post Change Review",
+      "description": "Review changes in reported likes, comments and shares across two Facebook Page samples.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/facebook-post-change-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review",
+      "documentationPath": "apify/facebook-post-change-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:57.775Z",
+        "expectedTool": "apifmcpfactory--facebook-post-change-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/youtube-video-review",
+      "slug": "youtube-video-review",
+      "title": "YouTube Video Review Queue",
+      "description": "Create a dated watch, cite or skip queue from eligible YouTube results, with source links.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/youtube-video-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/youtube-video-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review",
+      "documentationPath": "apify/youtube-video-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:57.776Z",
+        "expectedTool": "apifmcpfactory--youtube-video-review",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }
@@ -512,7 +584,7 @@
       "actor": "apifmcpfactory/employer-job-change-monitor",
       "slug": "employer-job-change-monitor",
       "title": "Employer Job Change Monitor",
-      "description": "See which jobs from public Lever employer boards entered your saved search, changed, or need a source check.",
+      "description": "Review public Lever jobs entering a saved search, changing or needing a source check.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
@@ -520,8 +592,44 @@
       "documentationPath": "apify/employer-job-change-monitor/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:21.362Z",
+        "checkedAt": "2026-12-06T11:11:58.057Z",
         "expectedTool": "apifmcpfactory--employer-job-change-monitor",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/meta-ad-change-review",
+      "slug": "meta-ad-change-review",
+      "title": "Meta Ad Library Change Review",
+      "description": "Compare two dated Meta Ad Library samples and review changes with source evidence.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review",
+      "documentationPath": "apify/meta-ad-change-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:58.497Z",
+        "expectedTool": "apifmcpfactory--meta-ad-change-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/facebook-page-identity-review",
+      "slug": "facebook-page-identity-review",
+      "title": "Facebook Page Identity Review",
+      "description": "Find source-backed Facebook Page links and compare dated Page records for identity changes.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/facebook-page-identity-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review",
+      "documentationPath": "apify/facebook-page-identity-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:58.516Z",
+        "expectedTool": "apifmcpfactory--facebook-page-identity-review",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }
@@ -530,7 +638,7 @@
       "actor": "apifmcpfactory/legal-entity-identity-review",
       "slug": "legal-entity-identity-review",
       "title": "Legal Entity Identity Review",
-      "description": "Check legal names and countries against the open LEI registry, flag conflicting or ambiguous records, and preserve dated source evidence.",
+      "description": "Review legal names and countries against LEI records, with ambiguity flags and dated evidence.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html",
@@ -538,8 +646,44 @@
       "documentationPath": "apify/legal-entity-identity-review/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:22.893Z",
+        "checkedAt": "2026-12-06T11:11:58.366Z",
         "expectedTool": "apifmcpfactory--legal-entity-identity-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/tiktok-comment-question-review",
+      "slug": "tiktok-comment-question-review",
+      "title": "TikTok Comment Question Review",
+      "description": "Rank questions found in permitted saved TikTok comments for content planning.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/tiktok-comment-question-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review",
+      "documentationPath": "apify/tiktok-comment-question-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:58.862Z",
+        "expectedTool": "apifmcpfactory--tiktok-comment-question-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/facebook-comment-thread-audit",
+      "slug": "facebook-comment-thread-audit",
+      "title": "Facebook Comment Thread Audit",
+      "description": "Audit saved Facebook comment threads and spot replies with missing parent records.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit",
+      "documentationPath": "apify/facebook-comment-thread-audit/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:58.940Z",
+        "expectedTool": "apifmcpfactory--facebook-comment-thread-audit",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }
@@ -548,7 +692,7 @@
       "actor": "apifmcpfactory/website-business-contact-review",
       "slug": "website-business-contact-review",
       "title": "Website Business Contact Review",
-      "description": "Find published organisation inboxes, telephone links and contact forms, with the page where each channel appeared.",
+      "description": "Find published organisation inboxes, telephone links and contact forms with their source pages.",
       "publisher": "HTF Agentic",
       "primaryUrl": "https://apify.com/apifmcpfactory/website-business-contact-review",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
@@ -556,8 +700,368 @@
       "documentationPath": "apify/website-business-contact-review/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-11-30T13:07:25.916Z",
+        "checkedAt": "2026-12-06T11:11:58.982Z",
         "expectedTool": "apifmcpfactory--website-business-contact-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/trending-now-region-review",
+      "slug": "trending-now-region-review",
+      "title": "Trending Now Region Review",
+      "description": "Review current Google Trends topics by country and compare matching titles across regions.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/trending-now-region-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/trending-now-region-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review",
+      "documentationPath": "apify/trending-now-region-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.404Z",
+        "expectedTool": "apifmcpfactory--trending-now-region-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/eu-procurement-lead-review",
+      "slug": "eu-procurement-lead-review",
+      "title": "EU Procurement Lead Review",
+      "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
+      "documentationPath": "apify/eu-procurement-lead-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.399Z",
+        "expectedTool": "apifmcpfactory--eu-procurement-lead-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/career-board-feed",
+      "slug": "career-board-feed",
+      "title": "Career Board Feed",
+      "description": "Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/career-board-feed",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/career-board-feed.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed",
+      "documentationPath": "apify/career-board-feed/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.284Z",
+        "expectedTool": "apifmcpfactory--career-board-feed",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/sheet-transfer-review",
+      "slug": "sheet-transfer-review",
+      "title": "Sheet Transfer Review",
+      "description": "Preview and verify a bounded Google Sheets transfer into a new tab with typed values.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review",
+      "documentationPath": "apify/sheet-transfer-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.914Z",
+        "expectedTool": "apifmcpfactory--sheet-transfer-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/storefront-catalog-review",
+      "slug": "storefront-catalog-review",
+      "title": "Storefront Catalog Review",
+      "description": "Review public Shopify and WooCommerce prices and availability with source and currency.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/storefront-catalog-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/storefront-catalog-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
+      "documentationPath": "apify/storefront-catalog-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.907Z",
+        "expectedTool": "apifmcpfactory--storefront-catalog-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/google-maps-place-review",
+      "slug": "google-maps-place-review",
+      "title": "Google Maps Place ID Review",
+      "description": "Review supplied location rows before linking them to Google Maps.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/google-maps-place-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/google-maps-place-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review",
+      "documentationPath": "apify/google-maps-place-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:11:59.923Z",
+        "expectedTool": "apifmcpfactory--google-maps-place-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/linkedin-profile-evidence-review",
+      "slug": "linkedin-profile-evidence-review",
+      "title": "LinkedIn Profile Evidence Review",
+      "description": "Review supplied professional records with source references, dates and date warnings.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review",
+      "documentationPath": "apify/linkedin-profile-evidence-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.341Z",
+        "expectedTool": "apifmcpfactory--linkedin-profile-evidence-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/linkedin-post-timeline-review",
+      "slug": "linkedin-post-timeline-review",
+      "title": "LinkedIn Profile Post Timeline Review",
+      "description": "Compare authorised LinkedIn post snapshots for new posts, text changes and available counts.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review",
+      "documentationPath": "apify/linkedin-post-timeline-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.345Z",
+        "expectedTool": "apifmcpfactory--linkedin-post-timeline-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/employer-job-search-pay-review",
+      "slug": "employer-job-search-pay-review",
+      "title": "Employer Job Search and Pay Review",
+      "description": "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/employer-job-search-pay-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review",
+      "documentationPath": "apify/employer-job-search-pay-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.557Z",
+        "expectedTool": "apifmcpfactory--employer-job-search-pay-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/linkedin-post-topic-review",
+      "slug": "linkedin-post-topic-review",
+      "title": "LinkedIn Post Topic Review",
+      "description": "Review LinkedIn post leads with matching topics, original rank and direct source links.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/linkedin-post-topic-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/linkedin-post-topic-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review",
+      "documentationPath": "apify/linkedin-post-topic-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.898Z",
+        "expectedTool": "apifmcpfactory--linkedin-post-topic-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/x-post-evidence-review",
+      "slug": "x-post-evidence-review",
+      "title": "X Post Evidence Review",
+      "description": "Find cited links to X posts and check whether selected posts are available as embeds.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/x-post-evidence-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/x-post-evidence-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review",
+      "documentationPath": "apify/x-post-evidence-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.991Z",
+        "expectedTool": "apifmcpfactory--x-post-evidence-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/professional-people-evidence-search",
+      "slug": "professional-people-evidence-search",
+      "title": "Professional People Evidence Search",
+      "description": "Find a bounded list of people with public employer evidence and a source link for each match.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/professional-people-evidence-search",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search",
+      "documentationPath": "apify/professional-people-evidence-search/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:00.879Z",
+        "expectedTool": "apifmcpfactory--professional-people-evidence-search",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/company-profile-evidence-review",
+      "slug": "company-profile-evidence-review",
+      "title": "Company Profile Evidence Review",
+      "description": "Review company links, listed websites and dated staffing figures with source evidence.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review",
+      "documentationPath": "apify/company-profile-evidence-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:01.464Z",
+        "expectedTool": "apifmcpfactory--company-profile-evidence-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/reddit-thread-evidence-review",
+      "slug": "reddit-thread-evidence-review",
+      "title": "Reddit Thread Evidence Review",
+      "description": "Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/reddit-thread-evidence-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review",
+      "documentationPath": "apify/reddit-thread-evidence-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:01.291Z",
+        "expectedTool": "apifmcpfactory--reddit-thread-evidence-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/job-search-eligibility-review",
+      "slug": "job-search-eligibility-review",
+      "title": "Job Search and Eligibility Review",
+      "description": "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/job-search-eligibility-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review",
+      "documentationPath": "apify/job-search-eligibility-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:01.320Z",
+        "expectedTool": "apifmcpfactory--job-search-eligibility-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/google-trends-history-review",
+      "slug": "google-trends-history-review",
+      "title": "Google Trends History Review",
+      "description": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/google-trends-history-review",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review",
+      "documentationPath": "apify/google-trends-history-review/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:17.733Z",
+        "expectedTool": "apifmcpfactory--google-trends-history-review",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/career-site-posting-index",
+      "slug": "career-site-posting-index",
+      "title": "Career Site Posting Index",
+      "description": "Find source-linked postings by employer domain and check whether saved jobs were removed.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/career-site-posting-index",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/career-site-posting-index.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index",
+      "documentationPath": "apify/career-site-posting-index/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:17.867Z",
+        "expectedTool": "apifmcpfactory--career-site-posting-index",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/sheet-keyed-reconciliation",
+      "slug": "sheet-keyed-reconciliation",
+      "title": "Google Sheets Keyed Reconciliation",
+      "description": "Preview Google Sheets changes by SKU, verify approved writes, and export the review.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation",
+      "documentationPath": "apify/sheet-keyed-reconciliation/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:01.933Z",
+        "expectedTool": "apifmcpfactory--sheet-keyed-reconciliation",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/retail-catalog-change-evidence",
+      "slug": "retail-catalog-change-evidence",
+      "title": "Barcode Price History",
+      "description": "Compare dated barcode price observations from Open Prices by retailer, date and currency.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence",
+      "documentationPath": "apify/retail-catalog-change-evidence/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:02.475Z",
+        "expectedTool": "apifmcpfactory--retail-catalog-change-evidence",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/keyword-demand-evidence",
+      "slug": "keyword-demand-evidence",
+      "title": "Keyword Planner Export Review",
+      "description": "Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence",
+      "documentationPath": "apify/keyword-demand-evidence/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T11:12:02.816Z",
+        "expectedTool": "apifmcpfactory--keyword-demand-evidence",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }

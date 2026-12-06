@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-keyword-demand-evidence": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

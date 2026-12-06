@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-eu-procurement-lead-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

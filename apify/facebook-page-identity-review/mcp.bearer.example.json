@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-facebook-page-identity-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

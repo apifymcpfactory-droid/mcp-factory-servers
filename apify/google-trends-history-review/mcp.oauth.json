@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-google-trends-history-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review"
+    }
+  }
+}

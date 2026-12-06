@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-sheet-transfer-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

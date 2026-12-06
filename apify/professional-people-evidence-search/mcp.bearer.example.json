@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-professional-people-evidence-search": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

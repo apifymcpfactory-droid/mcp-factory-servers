@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-storefront-catalog-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

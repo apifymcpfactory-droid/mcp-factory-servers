@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-facebook-comment-thread-audit": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

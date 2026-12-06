@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-tiktok-discovery-review": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+    }
+  }
+}

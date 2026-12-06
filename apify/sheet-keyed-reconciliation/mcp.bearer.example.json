@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-sheet-keyed-reconciliation": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

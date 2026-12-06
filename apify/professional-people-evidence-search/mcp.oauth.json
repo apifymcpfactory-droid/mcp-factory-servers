@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-professional-people-evidence-search": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search"
+    }
+  }
+}

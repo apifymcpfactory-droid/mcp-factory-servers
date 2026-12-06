@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-retail-catalog-change-evidence": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}
