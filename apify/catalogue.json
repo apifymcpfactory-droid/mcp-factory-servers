@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T13:20:43.863Z",
+  "generatedAt": "2026-12-06T15:19:29.510Z",
   "publisher": "HTF Agentic",
-  "inventoryVerifiedAt": "2026-12-06T09:56:00.713Z",
+  "inventoryVerifiedAt": "2026-12-06T15:05:59.495Z",
   "documentationOnly": true,
   "products": [
     {
@@ -1062,6 +1062,42 @@
         "verified": true,
         "checkedAt": "2026-12-06T11:12:02.816Z",
         "expectedTool": "apifmcpfactory--keyword-demand-evidence",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/news-coverage-evidence",
+      "slug": "news-coverage-evidence",
+      "title": "News Coverage Evidence",
+      "description": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence",
+      "documentationPath": "apify/news-coverage-evidence/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T15:10:12.953Z",
+        "expectedTool": "apifmcpfactory--news-coverage-evidence",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/creative-cut-comparison",
+      "slug": "creative-cut-comparison",
+      "title": "Creative Cut Comparison",
+      "description": "Compare two of your own MP4 edits for opening and pacing against the same brief.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison",
+      "documentationPath": "apify/creative-cut-comparison/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T15:10:12.947Z",
+        "expectedTool": "apifmcpfactory--creative-cut-comparison",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }

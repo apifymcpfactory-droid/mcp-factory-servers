@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-creative-cut-comparison": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}

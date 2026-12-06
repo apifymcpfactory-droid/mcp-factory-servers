@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "htf-news-coverage-evidence": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
+    }
+  }
+}

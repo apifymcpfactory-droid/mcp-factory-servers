@@ -1,6 +1,6 @@
 # HTF Agentic · Apify Actor MCP connections
 
-Choose the product for your task, review its Apify page, then connect its hosted Actor through MCP. This catalogue covers 59 publicly listed Actors verified in the inventory on 2026-12-06T09:56:00.713Z.
+Choose the product for your task, review its Apify page, then connect its hosted Actor through MCP. This catalogue covers 61 publicly listed Actors verified in the inventory on 2026-12-06T15:05:59.495Z.
 
 Apify is the commercial destination for each product. The HTF guide is the secondary product reference. These are connection documentation and example configurations; they are not implementation source for the Actors. No extra HTF server needs to be deployed to use these routes.
 
@@ -65,6 +65,8 @@ Apify is the commercial destination for each product. The HTF guide is the secon
 - [Google Sheets Keyed Reconciliation](sheet-keyed-reconciliation/README.md) — [Apify](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation) · [HTF guide](https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html)
 - [Barcode Price History](retail-catalog-change-evidence/README.md) — [Apify](https://apify.com/apifmcpfactory/retail-catalog-change-evidence) · [HTF guide](https://howthtechnologyfactory.pro/products/barcode-price-history.html)
 - [Keyword Planner Export Review](keyword-demand-evidence/README.md) — [Apify](https://apify.com/apifmcpfactory/keyword-demand-evidence) · [HTF guide](https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html)
+- [News Coverage Evidence](news-coverage-evidence/README.md) — [Apify](https://apify.com/apifmcpfactory/news-coverage-evidence) · [HTF guide](https://howthtechnologyfactory.pro/products/news-coverage-evidence.html)
+- [Creative Cut Comparison](creative-cut-comparison/README.md) — [Apify](https://apify.com/apifmcpfactory/creative-cut-comparison) · [HTF guide](https://howthtechnologyfactory.pro/products/creative-cut-comparison.html)
 
 ## Before running a tool
 
