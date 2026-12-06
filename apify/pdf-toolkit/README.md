@@ -41,6 +41,15 @@ If your client supports custom headers, an Apify API token can be used instead. 
 }
 ```
 
+## Evaluate one document task
+
+Use the [fictional two-page catalogue](https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=github&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=github-pdf-native-examples-01#pdf-workflow-guides) to review the input and decide what the recipient needs from the output.
+
+- [Extract page 2](https://apify.com/apifmcpfactory/pdf-toolkit/examples/extract-a-page-from-a-catalogue-pdf) when a reviewer needs one page. Inspect the returned PDF before sharing it.
+- [Compare a compression candidate](https://apify.com/apifmcpfactory/pdf-toolkit/examples/check-a-catalogue-pdf-after-compression) when download size matters. Check the dimensions, finish swatches and guide link before replacing a live file.
+
+The example pages expose the proposed inputs. Review [Apify pricing](https://apify.com/apifmcpfactory/pdf-toolkit/pricing) and get approval before running either preset. If you connect through [MCPize](https://mcpize.com/mcp/pdf-toolkit-mcp), review that edition's inputs and terms separately.
+
 ## First useful result
 
 1. Open the Apify product page above and check its current inputs, limits and pricing.
