@@ -1,0 +1,71 @@
+name: Publish one approved MCP Registry manifest
+
+on:
+  workflow_dispatch:
+    inputs:
+      actor:
+        description: Exact Actor to publish if absent from the Official MCP Registry
+        required: true
+        type: choice
+        options:
+          - video-frame-evidence
+          - news-coverage-evidence
+          - creative-cut-comparison
+
+permissions: {}
+
+concurrency:
+  group: htf-official-mcp-registry-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'apifymcpfactory-droid/mcp-factory-servers' && github.ref == 'refs/heads/main' && github.actor == 'apifymcpfactory-droid' && github.triggering_actor == 'apifymcpfactory-droid'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    env:
+      HTF_ACTOR: ${{ inputs.actor }}
+      HTF_SOURCE_SHA: ${{ github.sha }}
+    steps:
+      - name: Verify the selected manifest and publish it if absent
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$HTF_ACTOR" in
+            video-frame-evidence) manifest_sha=0e2e6c813be50bf883f824ca1e349e6085fcea516e33b8646f691a415a7ec137 ;;
+            news-coverage-evidence) manifest_sha=b955f00c040ab7e21c2d2e030d9d7345931ed635bb934672081c8dbfb29899d0 ;;
+            creative-cut-comparison) manifest_sha=94b885f60aa0f9d49deb23a5aeee122320aeadcbea8d8e97c3d94a1063b032b9 ;;
+            *) echo 'Unapproved Actor selection'; exit 1 ;;
+          esac
+          [[ "$HTF_SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          workdir="$(mktemp -d)"
+          cd "$workdir"
+          curl --fail --silent --show-error --proto '=https' \
+            "https://raw.githubusercontent.com/apifymcpfactory-droid/mcp-factory-servers/$HTF_SOURCE_SHA/apify/$HTF_ACTOR/server.json" \
+            --output server.json
+          printf '%s  server.json\n' "$manifest_sha" | sha256sum --check
+
+          registry='https://registry.modelcontextprotocol.io'
+          identity="io.github.apifymcpfactory-droid%2F$HTF_ACTOR"
+          endpoint="$registry/v0.1/servers/$identity/versions/latest"
+          http_status="$(curl --silent --show-error --proto '=https' --max-time 25 -o registry-before.json -w '%{http_code}' "$endpoint")"
+          case "$http_status" in
+            404) ;;
+            200) echo 'Registry identity already exists. Review the existing record without publishing.'; exit 0 ;;
+            *) echo "Registry preflight failed with HTTP $http_status; publication stopped."; exit 1 ;;
+          esac
+
+          archive='mcp-publisher_linux_amd64.tar.gz'
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            'https://github.com/modelcontextprotocol/registry/releases/download/v1.8.23/mcp-publisher_linux_amd64.tar.gz' \
+            --output "$archive"
+          printf '%s  %s\n' 'd338561760933e87af6dfce4673b0b9e76d2bb7b954f8d090a9285a77a2d449c' "$archive" | sha256sum --check
+          tar -xzf "$archive" mcp-publisher
+          ./mcp-publisher validate server.json
+          if ! ./mcp-publisher login github-oidc --registry "$registry" >/dev/null 2>&1; then
+            echo 'Registry OIDC authentication failed; publication stopped.'
+            exit 1
+          fi
+          ./mcp-publisher publish server.json

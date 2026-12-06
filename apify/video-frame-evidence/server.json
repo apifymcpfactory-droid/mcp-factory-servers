@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apifymcpfactory-droid/video-frame-evidence",
+  "title": "Video Frame Evidence | HTF Agentic",
+  "description": "Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence"
+    }
+  ],
+  "websiteUrl": "https://apify.com/apifmcpfactory/video-frame-evidence",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/3tJrdjxGDoqpo3E5w-actor-TV1pj0oXIeGZxawrI-hNAFXkesS7-Actor_icon_-_large_HTF_-_512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "HTF Agentic",
+      "commercialUrl": "https://apify.com/apifmcpfactory/video-frame-evidence",
+      "productWebsite": "https://howthtechnologyfactory.pro/products/video-frame-evidence.html",
+      "supportUrl": "https://howthtechnologyfactory.pro/contact.html",
+      "documentationUrl": "https://apify.com/apifmcpfactory/video-frame-evidence",
+      "hostingProvider": "Apify",
+      "actor": "apifmcpfactory/video-frame-evidence",
+      "actorBuild": "0.1.4",
+      "actorBuildId": "qoSiXdAJ81lnFhZqO",
+      "buildEvidence": "Current latest-tagged build from authenticated Actor metadata",
+      "billing": "Actor usage is billed to the connecting user by Apify. Check the linked product pricing before running tools.",
+      "authentication": "Sign in with Apify OAuth. For clients without OAuth, see the Apify MCP documentation for manual bearer-token setup.",
+      "metadataVersion": "1.0.0",
+      "nativeMcpVerifiedAt": "2026-12-06T18:18:34.821Z"
+    }
+  }
+}

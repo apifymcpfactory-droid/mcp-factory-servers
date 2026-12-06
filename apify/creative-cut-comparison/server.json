@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apifymcpfactory-droid/creative-cut-comparison",
+  "title": "Creative Cut Comparison | HTF Agentic",
+  "description": "Compare two of your own MP4 edits for opening and pacing against the same brief.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison"
+    }
+  ],
+  "websiteUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/3tJrdjxGDoqpo3E5w-actor-y2YttRMumqaaf9EzG-5BQEYUmSZE-Actor_icon_-_black_HTF_on_white_-_512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "HTF Agentic",
+      "commercialUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+      "productWebsite": "https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
+      "supportUrl": "https://howthtechnologyfactory.pro/contact.html",
+      "documentationUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+      "hostingProvider": "Apify",
+      "actor": "apifmcpfactory/creative-cut-comparison",
+      "actorBuild": "0.1.4",
+      "actorBuildId": "btXlMWW2j9dmNCamo",
+      "buildEvidence": "Verified public default Actor build",
+      "billing": "Actor usage is billed to the connecting user by Apify. Check the linked product pricing before running tools.",
+      "authentication": "Sign in with Apify OAuth. For clients without OAuth, see the Apify MCP documentation for manual bearer-token setup.",
+      "metadataVersion": "1.0.0",
+      "nativeMcpVerifiedAt": "2026-12-06T15:10:12.947Z"
+    }
+  }
+}

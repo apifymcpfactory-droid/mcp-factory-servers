@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apifymcpfactory-droid/news-coverage-evidence",
+  "title": "News Coverage Evidence | HTF Agentic",
+  "description": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
+    }
+  ],
+  "websiteUrl": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/3tJrdjxGDoqpo3E5w-actor-HxkaiYa8LNlYAZxC4-qrcXVkHg7V-actor-icon-draft.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "HTF Agentic",
+      "commercialUrl": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+      "productWebsite": "https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+      "supportUrl": "https://howthtechnologyfactory.pro/contact.html",
+      "documentationUrl": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+      "hostingProvider": "Apify",
+      "actor": "apifmcpfactory/news-coverage-evidence",
+      "actorBuild": "0.7.2",
+      "actorBuildId": "buJn2ugiML5uSdgsy",
+      "buildEvidence": "Verified public default Actor build",
+      "billing": "Actor usage is billed to the connecting user by Apify. Check the linked product pricing before running tools.",
+      "authentication": "Sign in with Apify OAuth. For clients without OAuth, see the Apify MCP documentation for manual bearer-token setup.",
+      "metadataVersion": "1.0.0",
+      "nativeMcpVerifiedAt": "2026-12-06T15:10:12.953Z"
+    }
+  }
+}
