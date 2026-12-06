@@ -45,6 +45,22 @@ If your client supports custom headers, an Apify API token can be used instead. 
 }
 ```
 
+## Start with the fictional Shopify catalogue
+
+You can read the saved reports above without starting a run. If you choose to run the fictional preview in your own Apify account, the public schema accepts this input:
+
+```json
+{
+  "stores": [{ "platform": "shopify", "origin": "https://mock.shop" }],
+  "perStoreLimit": 10,
+  "authorizedUse": false
+}
+```
+
+The studio's retained hosted preview produced ten fictional product rows and a saved report. The preview carries no report fee. Use **Open the storefront review** in Apify to inspect the output.
+
+For a live trial, confirm permission for both storefronts and include them in one review. Keep the exact variant, market and observation time beside each source product key. Use **Known matching products** only for products you have confirmed are equivalent. Check account pricing and approve a maximum charge before running.
+
 ## First useful result
 
 1. Open the Apify product page above and check its current inputs, limits and pricing.
@@ -58,7 +74,7 @@ The discovery check reported these input field names: `stores`, `perStoreLimit`,
 
 ## Costs and data
 
-Connecting through this configuration does not include free Actor usage. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
+Connecting does not start an Actor run. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
 
 Requests and inputs go to Apify and are processed by the selected Actor. This is a hosted connection, not local-only processing. Use inputs you are entitled to process and review the product's stated data-handling limits.
 
