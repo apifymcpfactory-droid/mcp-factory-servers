@@ -17,7 +17,7 @@ Open any of these examples without an Apify account. Each points to its product 
 
 [Open the complete Actor connection catalogue](apify/README.md) for product descriptions, direct Apify links, HTF guides and ready-to-adapt OAuth or Bearer-token configurations.
 
-Each connection selects one live Apify Actor. The catalogue currently documents 59 products. Choose the products needed for your task; you do not need to deploy another server.
+Each connection selects one live Apify Actor. The catalogue currently documents 61 products. Choose the products needed for your task; you do not need to deploy another server.
 
 ## Connect and use
 

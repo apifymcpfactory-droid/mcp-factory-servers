@@ -6,6 +6,12 @@ Review Google Trends CSVs or licensed archives for leaders, missing periods and 
 
 [Open the product on Apify](https://apify.com/apifmcpfactory/google-trends-history-review) · [HTF product guide](https://howthtechnologyfactory.pro/products/google-trends-history-review.html)
 
+## Evaluate one recurring report
+
+[Review the worked single-export example](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-insights-social-001&utm_content=github-trends-one-export-01#trends-one-export). The example compares two terms from the same Google Trends chart and keeps the original Explore link.
+
+If this matches a report you prepare repeatedly, start with one permitted export and its source link. Review the [Apify pricing](https://apify.com/apifmcpfactory/google-trends-history-review/pricing) and your run limit before authorising execution. Use the report as relative search interest for that chart.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
