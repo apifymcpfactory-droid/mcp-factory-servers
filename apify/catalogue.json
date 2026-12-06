@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T15:19:29.510Z",
+  "generatedAt": "2026-12-06T18:24:36.986Z",
   "publisher": "HTF Agentic",
-  "inventoryVerifiedAt": "2026-12-06T15:05:59.495Z",
+  "inventoryVerifiedAt": "2026-12-06T18:18:34.017Z",
   "documentationOnly": true,
   "products": [
     {
@@ -1098,6 +1098,24 @@
         "verified": true,
         "checkedAt": "2026-12-06T15:10:12.947Z",
         "expectedTool": "apifmcpfactory--creative-cut-comparison",
+        "actorToolExposed": true,
+        "executionTestedByDistributionAudit": false
+      }
+    },
+    {
+      "actor": "apifmcpfactory/video-frame-evidence",
+      "slug": "video-frame-evidence",
+      "title": "Video Frame Evidence",
+      "description": "Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps.",
+      "publisher": "HTF Agentic",
+      "primaryUrl": "https://apify.com/apifmcpfactory/video-frame-evidence",
+      "websiteUrl": "https://howthtechnologyfactory.pro/products/video-frame-evidence.html",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence",
+      "documentationPath": "apify/video-frame-evidence/README.md",
+      "discovery": {
+        "verified": true,
+        "checkedAt": "2026-12-06T18:18:34.821Z",
+        "expectedTool": "apifmcpfactory--video-frame-evidence",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
       }

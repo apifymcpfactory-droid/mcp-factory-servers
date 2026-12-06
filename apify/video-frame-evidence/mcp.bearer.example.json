@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "htf-video-frame-evidence": {
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence",
+      "headers": {
+        "Authorization": "Bearer <APIFY_TOKEN>"
+      }
+    }
+  }
+}
