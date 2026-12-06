@@ -47,12 +47,18 @@ If your client supports custom headers, an Apify API token can be used instead. 
 
 ## First useful result
 
-1. Open the Apify product page above and check its current inputs, limits and pricing.
-2. Connect and let your client discover the selected Actor's live tool schema.
-3. Supply inputs appropriate to the task described above. Ask the client to show the proposed inputs and explain any billable action before execution.
-4. Inspect the returned result and the run in your Apify account. Follow the product documentation for its output format and interpretation.
+Start with the free replay above to see how the importer handles a missing role when the source board returned an incomplete result.
 
-A useful starting request is: “Inspect the schema for Career Board Feed, explain the required inputs, and help me prepare one bounded run. Show the inputs for my review before running it.”
+For a hosted evaluation, inspect the [live input reference](https://apify.com/apifmcpfactory/career-board-feed/input-schema) and [Apify pricing](https://apify.com/apifmcpfactory/career-board-feed/pricing) before approving a run. This example uses the three public boards in the product input and caps the result at 12 jobs per board.
+
+```json
+{
+  "boards": ["greenhouse:cloudflare", "lever:palantir", "ashby:notion"],
+  "perBoardLimit": 12
+}
+```
+
+Open the dataset and source-coverage report from the same run. The job counts can change. If a board is capped or unavailable, keep its existing jobs and send the gap for review. Only reconcile removals from a source that completed under the same board and query scope.
 
 The discovery check reported these input field names: `boards`, `perBoardLimit`, `waitSecs`. Query the live schema for types, required values and current limits.
 
