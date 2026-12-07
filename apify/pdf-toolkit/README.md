@@ -50,6 +50,12 @@ Use the [fictional two-page catalogue](https://howthtechnologyfactory.pro/produc
 
 The example pages expose the proposed inputs. Review [Apify pricing](https://apify.com/apifmcpfactory/pdf-toolkit/pricing) and get approval before running either preset. If you connect through [MCPize](https://mcpize.com/mcp/pdf-toolkit-mcp), review that edition's inputs and terms separately.
 
+## Keep public PDF approval separate from catalogue export
+
+If your product information or catalogue system already generates files, keep its master in the digital asset library. Use a separate lightweight review copy for the public download. Record its source revision, brand and language. Just before publishing, check whether a newer master has arrived. If so, review a fresh candidate and leave the existing download live.
+
+[Try the public download handoff with two actual sample files](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=github&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=github-pdf-publishing-handoff-01&htf_campaign=PDF-TOOLKIT-001&htf_product=pdf-toolkit&htf_post=github-pdf-publishing-handoff-01#pdf-catalogue-publishing-handoff). The example uses a fictional catalogue and a locally generated candidate. It starts no hosted run.
+
 ## Rehearse the replacement decision in n8n
 
 [Download the offline workflow](./pdf-compression-rehearsal.n8n.json) and use n8n's [Import from File](https://docs.n8n.io/workflows/export-import/) option. Execute it manually and inspect the eight rows returned by **Mock output checks**.
