@@ -41,6 +41,14 @@ If your client supports custom headers, an Apify API token can be used instead. 
 }
 ```
 
+## Evaluate a mixed-source feed
+
+For one employer, start with the source documentation for [Greenhouse](https://docs.greenhouse.io/job-board.html#list-jobs), [Lever](https://github.com/lever/postings-api) or [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api). Compare how the source identifies a posting and distinguishes the listing link from the application link.
+
+For a recurring report across supported platforms, open the [mixed-board walkthrough](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261207-multi-ats-feed-001&utm_content=github-multi-ats-feed-evaluation-01&htf_campaign=HTF-20261207-MULTI-ATS-FEED-001&htf_post=github-multi-ats-feed-evaluation-01#evaluate-mixed-job-boards) and inspect the dated output first. Decide which fields your downstream report requires and test them on a small set of approved employer boards. Retain the source and employer board with the posting ID or link so a repeated pull can be compared consistently.
+
+The [Apify example](https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards) caps the returned records per input. A posting missing from a capped or failed pull still needs verification before you treat it as closed. Check [current pricing](https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing) and your account allowance before running the example.
+
 ## First useful result
 
 1. Open the Apify product page above and check its current inputs, limits and pricing.
