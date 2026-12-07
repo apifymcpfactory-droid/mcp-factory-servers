@@ -1,6 +1,6 @@
 # HTF Agentic · Apify Actor MCP connections
 
-Choose the product for your task, review its Apify page, then connect its hosted Actor through MCP. This catalogue covers 62 publicly listed Actors verified in the inventory on 2026-12-06T18:18:34.017Z.
+Choose the product for your task, review its Apify page, then connect its hosted Actor through MCP. This catalogue covers 62 publicly listed Actors verified in the 6 December 2026 inventory, plus Shoppable Video Margin Review verified on 7 December 2026.
 
 Apify is the commercial destination for each product. The HTF guide is the secondary product reference. These are connection documentation and example configurations; they are not implementation source for the Actors. No extra HTF server needs to be deployed to use these routes.
 
@@ -68,6 +68,7 @@ Apify is the commercial destination for each product. The HTF guide is the secon
 - [News Coverage Evidence](news-coverage-evidence/README.md) — [Apify](https://apify.com/apifmcpfactory/news-coverage-evidence) · [HTF guide](https://howthtechnologyfactory.pro/products/news-coverage-evidence.html)
 - [Creative Cut Comparison](creative-cut-comparison/README.md) — [Apify](https://apify.com/apifmcpfactory/creative-cut-comparison) · [HTF guide](https://howthtechnologyfactory.pro/products/creative-cut-comparison.html)
 - [Video Frame Evidence](video-frame-evidence/README.md) — [Apify](https://apify.com/apifmcpfactory/video-frame-evidence) · [HTF guide](https://howthtechnologyfactory.pro/products/video-frame-evidence.html)
+- [Shoppable Video Margin Review](shoppable-video-margin-review/README.md) — [Apify](https://apify.com/apifmcpfactory/shoppable-video-margin-review) · [HTF guide](https://howthtechnologyfactory.pro/products/shoppable-video-margin-review.html)
 
 ## Before running a tool
 
