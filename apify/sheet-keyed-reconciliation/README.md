@@ -10,6 +10,12 @@ Preview Google Sheets changes by SKU, verify approved writes, and export the rev
 
 [Inspect the four-cell supplier preview](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheet-approval-01#sheet-preview-example). The page shows the current and proposed values by SKU and links to the downloadable fictional CSV.
 
+### Where the workbook approval fits
+
+If a supplier sends stock or prices to a shared sheet, use the [Shopify handoff](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheets-shopify-handoff-01&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_product=sheet-keyed-reconciliation&htf_post=github-sheets-shopify-handoff-01#before-shopify-import) or [WooCommerce handoff](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheets-woocommerce-handoff-01&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_product=sheet-keyed-reconciliation&htf_post=github-sheets-woocommerce-handoff-01#before-woocommerce-sync) to see where to review the proposed cells by SKU. Record approval against the preview, verify the approved cells after a workbook write and use the store connector's own dry run before changing the store. A new edit to the target cells calls for a fresh preview.
+
+For repeat supplier files, [estimate the monthly preview and apply charges](https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-sheets-approval-pricing-01&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_product=sheet-keyed-reconciliation&htf_post=github-sheets-approval-pricing-01#monthly-run-estimate) or [ask about the approval workflow](https://howthtechnologyfactory.pro/contact.html?htf_enquiry=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_product=sheet-keyed-reconciliation&htf_post=github-sheets-approval-enquiry-01). An enquiry can start with the approximate number of rows, how often files arrive and who approves them. Leave workbook links and supplier data out of the first message.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
