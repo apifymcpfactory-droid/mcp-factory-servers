@@ -65,6 +65,8 @@ The discovery check reported these input field names: `action`, `files`, `option
 
 Connecting through this configuration does not include free Actor usage. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
 
+For a recurring catalogue workflow, [estimate the event charges for your expected results and starts](https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=github&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=github-pdf-batch-cost-01&htf_campaign=PDF-TOOLKIT-001&htf_product=pdf-toolkit&htf_post=github-pdf-batch-cost-01#pdf-batch-cost). The calculator uses the Apify tariff and keeps the entered figures in your browser. [Read the fictional catalogue preflight as JSON](https://howthtechnologyfactory.pro/insights/pdf-catalogue-preflight.json) for the sample fingerprint, acceptance checks and exact native example inputs. Ask for buyer approval before executing a paid run.
+
 Requests and inputs go to Apify and are processed by the selected Actor. This is a hosted connection, not local-only processing. Use inputs you are entitled to process and review the product's stated data-handling limits.
 
 ## Verification and recovery
