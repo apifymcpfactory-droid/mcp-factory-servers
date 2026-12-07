@@ -10,6 +10,8 @@ Review domains for DNS, registration, certificate, HTTP and email-authentication
 
 Start with the [fictional 12-site migration handoff](https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=github-domain-batch-signoff-01#count-sites). It shows how to report nine sites ready, one unexpected mail-policy value and two lookups to recheck. The example and worksheet can be read before connecting Apify.
 
+Use the [portfolio event-charge calculator](https://howthtechnologyfactory.pro/products/domain-health-audit.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=github-domain-portfolio-calc-01&htf_campaign=HTF-20261206-DOMAIN-MSP-001&htf_post=github-domain-portfolio-calc-01#portfolio-budget) to price your expected audits, reports, optional deep DKIM scans and billable start events. For example, four weekly batches of 250 domains with one report and one billable start per batch model USD 8.20020 on Starter before plan fees, credits and taxes. Confirm the current tariff and your own allowance before starting a run.
+
 For a live evaluation, use public domains that you are authorised to check. Compare the observed website destination, certificate and published mail records with the agreed migration plan. Keep unresolved observations open for review. The handoff verifies those observations against the plan. Mail delivery requires its own test.
 
 Use the Apify workflow for bulk runs. If you evaluate the [separate MCPize edition](https://mcpize.com/mcp/domain-health-audit-mcp), check its own limits and billing.
