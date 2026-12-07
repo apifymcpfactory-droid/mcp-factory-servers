@@ -50,6 +50,16 @@ Use the [fictional two-page catalogue](https://howthtechnologyfactory.pro/produc
 
 The example pages expose the proposed inputs. Review [Apify pricing](https://apify.com/apifmcpfactory/pdf-toolkit/pricing) and get approval before running either preset. If you connect through [MCPize](https://mcpize.com/mcp/pdf-toolkit-mcp), review that edition's inputs and terms separately.
 
+## Rehearse the replacement decision in n8n
+
+[Download the offline workflow](./pdf-compression-rehearsal.n8n.json) and use n8n's [Import from File](https://docs.n8n.io/workflows/export-import/) option. Execute it manually and inspect the eight rows returned by **Mock output checks**.
+
+- The smaller-file case proposes the compressed candidate.
+- Equal, larger or invalid results leave the original in place.
+- The workflow uses fictional sizes and URLs. It sends no requests, processes no files and uses no credentials.
+
+Use the [catalogue acceptance checks](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-pdf-n8n-001&utm_content=github-pdf-n8n-catalogue-01&htf_campaign=HTF-20261206-PDF-N8N-001&htf_product=pdf-toolkit&htf_post=github-pdf-n8n-catalogue-01#catalogue-preflight) to review page size, legibility and links before replacing a real file. An Apify run is a separate, billable evaluation. [Review the live rate](https://apify.com/apifmcpfactory/pdf-toolkit/pricing) or [ask about recurring public PDF batches](https://howthtechnologyfactory.pro/contact.html?htf_enquiry=pdf-toolkit&htf_campaign=HTF-20261206-PDF-N8N-001&htf_product=pdf-toolkit&htf_post=github-pdf-n8n-batch-enquiry-01).
+
 ## First useful result
 
 1. Open the Apify product page above and check its current inputs, limits and pricing.

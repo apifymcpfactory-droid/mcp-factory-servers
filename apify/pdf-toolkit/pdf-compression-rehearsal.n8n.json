@@ -1,0 +1,63 @@
+{
+  "name": "Review a PDF compression result (offline)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ad33d3ad-44a1-4f48-888f-7c6ba1628761",
+      "name": "When clicking Execute Workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "function decide(raw, originalUrl) {\n  const fail = () => ({ decision: 'invalid_result', selectedUrl: originalUrl, bytesSaved: null });\n  const a = Array.isArray(raw) ? raw : [raw];\n  if (a.length !== 1 || !a[0]) return fail();\n  const r = a[0];\n  const sizes = [r.sizeBefore,r.sizeAfter];\n  if (r.action !== 'compress' || r.inputCount !== 1 || !sizes.every(x=>Number.isSafeInteger(x)&&x>0) ||\n      !Array.isArray(r.outputUrls) || r.outputUrls.length!==1) return fail();\n  const output = r.outputUrls[0];\n  if (typeof output !== 'string' || !/^https:\\/\\/api\\.apify\\.com\\/v2\\/key-value-stores\\/[A-Za-z0-9]+\\/records\\/[A-Za-z0-9_.%~-]+$/i.test(output)) return fail();\n  const keepCompressed = r.sizeAfter < r.sizeBefore;\n  return {decision:keepCompressed?'use_compressed':'keep_original',\n    selectedUrl: keepCompressed ? output : originalUrl,\n    bytesSaved: Math.max(0, r.sizeBefore-r.sizeAfter),\n    beforeBytes:r.sizeBefore,afterBytes:r.sizeAfter};\n}\nconst originalUrl='https://example.com/public-demo.pdf';\nconst outputUrl='https://api.apify.com/v2/key-value-stores/FictionalStore/records/compressed.pdf';\nconst row={action:'compress',inputCount:1,sizeBefore:1000,sizeAfter:900,outputUrls:[outputUrl]};\nconst fixtures=[\n  ['smaller',[row],'use_compressed',outputUrl,100],\n  ['equal',[{...row,sizeAfter:1000}],'keep_original',originalUrl,0],\n  ['larger',[{...row,sizeAfter:1100}],'keep_original',originalUrl,0],\n  ['empty',[],'invalid_result',originalUrl,null],\n  ['two_outputs',[{...row,outputUrls:[outputUrl,outputUrl]}],'invalid_result',originalUrl,null],\n  ['non_numeric',[{...row,sizeAfter:'900'}],'invalid_result',originalUrl,null],\n  ['unexpected_output_host',[{...row,outputUrls:['https://example.com/unknown.pdf']}],'invalid_result',originalUrl,null],\n  ['provider_error',{error:{message:'fictional error'}},'invalid_result',originalUrl,null],\n];\nconst results=fixtures.map(([test,body,want,url,bytes])=>{\n  const got=decide(body,originalUrl);\n  const passed=got.decision===want&&got.selectedUrl===url&&got.bytesSaved===bytes;\n  if (!passed) throw Error('Fixture failed: '+test);\n  return {test,passed,...got};\n});\nreturn results.map(json=>({json}));"
+      },
+      "id": "ad33d3ad-44a1-4f48-888f-7c6ba1628762",
+      "name": "Mock output checks",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Rehearse a PDF compression decision\n\nSelect Execute Workflow and read the output of Mock output checks. The eight fictional cases cover a smaller file, an equal or larger file, missing or malformed results and an unexpected output host.\n\nThis workflow runs fixture logic inside your n8n instance. It makes no requests, processes no PDF and uses no credentials. Check page dimensions, legibility and links separately before replacing a real file.",
+        "width": 540,
+        "height": 300
+      },
+      "id": "ad33d3ad-44a1-4f48-888f-7c6ba1628763",
+      "name": "About the fictional fixtures",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -20,
+        160
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking Execute Workflow": {
+      "main": [
+        [
+          {
+            "node": "Mock output checks",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}
