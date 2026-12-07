@@ -12,6 +12,14 @@ Check frames at edit cues in a WebM clip and export a printable sheet with measu
 
 Use the saved example to decide whether you need both displayed timestamps beside the cue and a source fingerprint in the same handoff. A buyer-funded test starts with one authorised WebM and one cue.
 
+## Review one cue with your delivery team
+
+1. Pick a question tied to one cue, such as whether the end card is visible at the agreed time. Record which cut and aspect ratio the reviewer is checking.
+2. In the [completed studio walkthrough](https://howthtechnologyfactory.pro/products/video-frame-evidence.html?htf_campaign=HTF-20261206-VIDEO-FRAME-001&htf_product=video-frame-evidence&htf_post=github-video-frame-delivery-sample-01#sample-walkthrough), identify the requested cue, the displayed frame's start time and the following frame. Use the source fingerprint to distinguish two exports with similar names.
+3. For an approved test, use one short, authorised WebM in a restricted Apify key-value store. Review the [current price per completed report](https://apify.com/apifmcpfactory/video-frame-evidence/pricing?htf_post=github-video-frame-delivery-pricing-01) and maximum charge before running. Save the contact sheet and timestamp manifest where your review team is authorised to access them.
+
+If this is a recurring handoff, [share your approximate clip volume and review cadence](https://howthtechnologyfactory.pro/contact.html?htf_enquiry=video-frame-evidence&htf_campaign=HTF-20261206-VIDEO-FRAME-001&htf_product=video-frame-evidence&htf_post=github-video-frame-delivery-enquiry-01). Leave out footage, clip links, client names and unreleased project details.
+
 ## Connect
 
 This product runs on Apify. Its MCP connection uses Apify's hosted Streamable HTTP service with this Actor selected:
