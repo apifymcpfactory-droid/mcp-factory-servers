@@ -58,6 +58,8 @@ The example pages expose the proposed inputs. Review [Apify pricing](https://api
 - Equal, larger or invalid results leave the original in place.
 - The workflow uses fictional sizes and URLs. It sends no requests, processes no files and uses no credentials.
 
+Verified on self-hosted n8n 2.49.9. The import and manual execution passed all eight fictional cases.
+
 Use the [catalogue acceptance checks](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-pdf-n8n-001&utm_content=github-pdf-n8n-catalogue-01&htf_campaign=HTF-20261206-PDF-N8N-001&htf_product=pdf-toolkit&htf_post=github-pdf-n8n-catalogue-01#catalogue-preflight) to review page size, legibility and links before replacing a real file. An Apify run is a separate, billable evaluation. [Review the live rate](https://apify.com/apifmcpfactory/pdf-toolkit/pricing) or [ask about recurring public PDF batches](https://howthtechnologyfactory.pro/contact.html?htf_enquiry=pdf-toolkit&htf_campaign=HTF-20261206-PDF-N8N-001&htf_product=pdf-toolkit&htf_post=github-pdf-n8n-batch-enquiry-01).
 
 ## First useful result
