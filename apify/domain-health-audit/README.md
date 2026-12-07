@@ -4,7 +4,15 @@ Published by **HTF Agentic**.
 
 Review domains for DNS, registration, certificate, HTTP and email-authentication issues, then inspect the reported findings and suggested fixes.
 
-[Open the product on Apify](https://apify.com/apifmcpfactory/domain-health-audit) · [HTF product guide](https://howthtechnologyfactory.pro/products/domain-health-audit.html)
+[Check portfolio pricing on Apify](https://apify.com/apifmcpfactory/domain-health-audit/pricing) · [HTF product guide](https://howthtechnologyfactory.pro/products/domain-health-audit.html)
+
+## Evaluate a portfolio handoff
+
+Start with the [fictional 12-site migration handoff](https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=github-domain-batch-signoff-01#count-sites). It shows how to report nine sites ready, one unexpected mail-policy value and two lookups to recheck. The example and worksheet can be read before connecting Apify.
+
+For a live evaluation, use public domains that you are authorised to check. Compare the observed website destination, certificate and published mail records with the agreed migration plan. Keep unresolved observations open for review. The handoff verifies those observations against the plan. Mail delivery requires its own test.
+
+Use the Apify workflow for bulk runs. If you evaluate the [separate MCPize edition](https://mcpize.com/mcp/domain-health-audit-mcp), check its own limits and billing.
 
 ## Connect
 
@@ -43,7 +51,7 @@ If your client supports custom headers, an Apify API token can be used instead. 
 
 ## First useful result
 
-1. Open the Apify product page above and check its current inputs, limits and pricing.
+1. Read the [Apify input schema](https://apify.com/apifmcpfactory/domain-health-audit/input-schema) and check the current prices before preparing a run.
 2. Connect and let your client discover the selected Actor's live tool schema.
 3. Supply inputs appropriate to the task described above. Ask the client to show the proposed inputs and explain any billable action before execution.
 4. Inspect the returned result and the run in your Apify account. Follow the product documentation for its output format and interpretation.
@@ -66,7 +74,7 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 
 ## Documentation and support
 
-- [Product documentation and pricing](https://apify.com/apifmcpfactory/domain-health-audit)
+- [Apify product documentation](https://apify.com/apifmcpfactory/domain-health-audit)
 - [HTF guide](https://howthtechnologyfactory.pro/products/domain-health-audit.html)
 - [Product support](https://apify.com/apifmcpfactory/domain-health-audit/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)
