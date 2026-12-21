@@ -1,0 +1,20 @@
+{
+  "mode": "signals",
+  "days": 90,
+  "focus": "requests",
+  "products": [
+    "office furniture",
+    "office chairs",
+    "desk seating",
+    "hotel furniture",
+    "mobilier de bureau",
+    "tables et chaises",
+    "assentos para escritório",
+    "mobiliário de escritório",
+    "muebles de oficina",
+    "meble biurowe"
+  ],
+  "minLeadDays": 18,
+  "relevance": "title",
+  "limit": 25
+}

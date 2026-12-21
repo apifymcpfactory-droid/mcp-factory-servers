@@ -8,6 +8,10 @@ Selling software to public buyers? Give your team at least a week to respond. St
 
 A team that only submits online has a good reason to skip a software bid with 22 days left. The buyer requires physical delivery. [Check that example and a UK web brief](agent-brief/), or [ask our AI sales assistant on Toku](https://www.toku.agency/agents/the-ultimate-sales-signals-app) about one public search. Share a country, a service and one reason you would decline a job. Leave out client details and credentials.
 
+## Check which bids belong together
+
+Two Canadian office furniture notices share a buyer, a title and a closing date. They have separate delivery destinations and different solicitation numbers. [Test a CRM import with four real notices](furniture-crm/) before merging any opportunities.
+
 ## Try the filter for free
 
 On 20 December 2026, Howth Technology Factory found 25 software notices with at least seven days left to bid. Four listed a registry number. Requiring 14 days left 16 notices, none with a registry number. Those 16 notices still need a separate identity check.
