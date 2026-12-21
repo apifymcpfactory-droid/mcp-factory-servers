@@ -1,0 +1,111 @@
+{
+  "product": "The Ultimate Sales Signals App",
+  "publisher": "Howth Technology Factory",
+  "observedAt": "2026-12-21T11:07:03.568Z",
+  "method": "One local search with the published search code followed by a separate check of each original record. No customer data. Counts are specific to this sample.",
+  "input": "input.json",
+  "pricing": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+  "checks": [
+    {
+      "country": "BR",
+      "reference": "14674303000102-1-000001/2027",
+      "observed": {
+        "buyer": "TRIBUNAL DE CONTAS DO ESTADO DA BAHIA",
+        "termMatched": "GPU",
+        "publicationDate": "2026-12-15",
+        "deadline": "2027-01-07",
+        "daysLeft": 17,
+        "match": "unmatched",
+        "disposition": "review"
+      },
+      "source": {
+        "publisher": "Ministério da Gestão e da Inovação em Serviços Públicos • Compras.gov.br and PNCP",
+        "notice": "https://pncp.gov.br/app/editais/14674303000102/2027/1",
+        "record": "https://pncp.gov.br/api/consulta/v1/orgaos/14674303000102/compras/2027/1",
+        "terms": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+      },
+      "manualReview": {
+        "purchase": "Desktop computers and external storage",
+        "route": "Desktop sales",
+        "evidenceOfGpuRental": false,
+        "reason": "A GPU in a desktop does not establish a need for rented computing time."
+      }
+    },
+    {
+      "country": "PL",
+      "reference": "877292-2026",
+      "observed": {
+        "buyer": "Uniwersytet w Białymstoku",
+        "termMatched": "GPU",
+        "publicationDate": "2026-12-17",
+        "deadline": "2027-01-13",
+        "daysLeft": 23,
+        "match": "unmatched",
+        "disposition": "review"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "notice": "https://ted.europa.eu/en/notice/-/detail/877292-2026",
+        "record": "https://ted.europa.eu/en/notice/877292-2026/xml",
+        "terms": "https://ted.europa.eu/en/legal-notice"
+      },
+      "manualReview": {
+        "purchase": "An AI server with eight GPU accelerators",
+        "route": "Server sales",
+        "evidenceOfGpuRental": false,
+        "reason": "One server purchase. Eight accelerators do not imply eight leads."
+      }
+    },
+    {
+      "country": "SI",
+      "reference": "851756-2026",
+      "observed": {
+        "buyer": "MINISTRSTVO ZA NOTRANJE ZADEVE IN JAVNO UPRAVO",
+        "termMatched": "GPU",
+        "publicationDate": "2026-12-08",
+        "deadline": "2027-01-15",
+        "daysLeft": 25,
+        "match": "unmatched",
+        "disposition": "review"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "notice": "https://ted.europa.eu/en/notice/-/detail/851756-2026",
+        "record": "https://ted.europa.eu/en/notice/851756-2026/xml",
+        "terms": "https://ted.europa.eu/en/legal-notice"
+      },
+      "manualReview": {
+        "purchase": "Office furniture",
+        "route": "Exclude from compute leads",
+        "evidenceOfGpuRental": false,
+        "reason": "The title contains GPU. The procurement classification is 39130000, office furniture."
+      }
+    },
+    {
+      "country": "DE",
+      "reference": "885526-2026",
+      "observed": {
+        "buyer": "Otto-von-Guericke-Universität Magdeburg, Abt. Beschaffung, Zahlstelle (K13)",
+        "termMatched": "GPU",
+        "publicationDate": "2026-12-21",
+        "deadline": "2027-01-29",
+        "daysLeft": 39,
+        "match": "unmatched",
+        "disposition": "review"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "notice": "https://ted.europa.eu/en/notice/-/detail/885526-2026",
+        "record": "https://ted.europa.eu/en/notice/885526-2026/xml",
+        "terms": "https://ted.europa.eu/en/legal-notice"
+      },
+      "manualReview": {
+        "purchase": "Supply and installation of a GPU high-performance computer",
+        "route": "Computing system sales",
+        "evidenceOfGpuRental": false,
+        "reason": "Check the installation obligations as well as equipment specifications."
+      }
+    }
+  ],
+  "limits": "Review the current source, amendments and supplier eligibility. The manual classifications are separate from the search output. A published notice is not an invitation to send marketing."
+}
