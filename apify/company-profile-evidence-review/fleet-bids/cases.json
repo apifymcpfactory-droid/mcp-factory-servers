@@ -1,0 +1,176 @@
+{
+  "product": "The Ultimate Sales Signals App",
+  "madeBy": "Howth Technology Factory",
+  "searchUTC": "2026-12-21T11:31:52.741Z",
+  "sourceVerificationDate": "2026-12-21",
+  "method": "Local run of the published search code with input.json. We separately opened seven original notices and the municipal item list. This file is an annotated example, not the raw output. No contacts or CRM writes.",
+  "scope": {
+    "sourcesChecked": 11,
+    "recordsScanned": 26974,
+    "matches": 7,
+    "buyerMarkets": 5,
+    "coverage": "One title search across the supported request sources. Results and dates can change. Check for amendments and local submission rules."
+  },
+  "cases": [
+    {
+      "searchResult": {
+        "buyer": "MUNICIPIO DE RIBEIRAO CORRENTE",
+        "market": "BR",
+        "publication": "2026-12-14",
+        "responseDate": "2026-12-29",
+        "titleMatch": "ARLA 32 → arla 32 (title)",
+        "reference": "45318789000161-1-000036/2026",
+        "officialNotice": "https://pncp.gov.br/app/editais/45318789000161/2026/36"
+      },
+      "source": {
+        "publisher": "Ministério da Gestão e da Inovação em Serviços Públicos • Compras.gov.br and PNCP",
+        "licence": "Brazilian federal open data • retain attribution",
+        "terms": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm",
+        "record": "https://pncp.gov.br/api/consulta/v1/orgaos/45318789000161/compras/2026/36"
+      },
+      "manualCheck": {
+        "route": "item",
+        "why": "Item 3 lists ARLA 32 in 20 L packs. The price registration is for potential future purchases. Check whether bidding on the item alone is allowed.",
+        "itemEvidence": "https://pncp.gov.br/api/pncp/v1/orgaos/45318789000161/compras/2026/36/itens?pagina=1&tamanhoPagina=10",
+        "itemNumber": 3,
+        "listedPacks": 100,
+        "packLitres": 20,
+        "listedLitres": 2000,
+        "orderConfirmed": false,
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "Dopravní podnik hl. m. Prahy, akciová společnost",
+        "market": "CZ",
+        "publication": "2026-11-25",
+        "responseDate": "2026-12-30",
+        "titleMatch": "AUS 32 → aus 32 (title)",
+        "reference": "183036cd-261f-4fd8-b278-09e0eb404060",
+        "officialNotice": "https://ted.europa.eu/en/notice/-/detail/818911-2026"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "licence": "EU procurement notice reuse",
+        "terms": "https://ted.europa.eu/en/legal-notice",
+        "record": "https://ted.europa.eu/en/notice/818911-2026/xml"
+      },
+      "manualCheck": {
+        "route": "equipment_and_service",
+        "why": "The Prague transport operator also requires dispenser rental and maintenance, including round-the-clock service.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "Foyer Territorial de l'Enfance de Martinique",
+        "market": "FR",
+        "publication": "2026-12-04",
+        "responseDate": "2027-01-04",
+        "titleMatch": "AdBlue → adblue (title)",
+        "reference": "26-117741",
+        "officialNotice": "https://www.boamp.fr/pages/avis/?q=idweb:26-117741"
+      },
+      "source": {
+        "publisher": "DILA • BOAMP, France",
+        "licence": "Licence Ouverte / Open Licence 2.0",
+        "terms": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+        "record": "https://www.boamp.fr/api/explore/v2.1/catalog/datasets/boamp/records?select=idweb%2Cobjet%2Cdateparution%2Cdatefindiffusion%2Cdatelimitereponse%2Cnomacheteur%2Ccode_departement%2Cfamille%2Cnature_libelle%2Cetat%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Cprocedure_libelle&where=idweb%3D%2726-117741%27&order_by=dateparution+DESC&limit=1&timezone=Europe%2FParis"
+      },
+      "manualCheck": {
+        "route": "fuel_card",
+        "why": "The buyer in Martinique specifies payment cards for fuel and AdBlue.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "UNIVERSIDADE FEDERAL DO RIO GRANDE - FURG",
+        "market": "BR",
+        "publication": "2026-12-15",
+        "responseDate": "2027-01-06",
+        "titleMatch": "ARLA 32 → arla 32 (title)",
+        "reference": "94877586000110-1-000080/2026",
+        "officialNotice": "https://pncp.gov.br/app/editais/94877586000110/2026/80"
+      },
+      "source": {
+        "publisher": "Ministério da Gestão e da Inovação em Serviços Públicos • Compras.gov.br and PNCP",
+        "licence": "Brazilian federal open data • retain attribution",
+        "terms": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm",
+        "record": "https://pncp.gov.br/api/consulta/v1/orgaos/94877586000110/compras/2026/80"
+      },
+      "manualCheck": {
+        "route": "fuel_card",
+        "why": "The university requires an accredited service station network with a management and card system.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "SIA \"Atkritumu apsaimniekošanas sabiedrība \"PIEJŪRA\"\"",
+        "market": "LV",
+        "publication": "2026-12-18",
+        "responseDate": "2027-01-20",
+        "titleMatch": "AdBlue → adblue (title)",
+        "reference": "cd125b99-590a-4a75-abfe-411ebb9dcbe0",
+        "officialNotice": "https://ted.europa.eu/en/notice/-/detail/884867-2026"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "licence": "EU procurement notice reuse",
+        "terms": "https://ted.europa.eu/en/legal-notice",
+        "record": "https://ted.europa.eu/en/notice/884867-2026/xml"
+      },
+      "manualCheck": {
+        "route": "combined_supply",
+        "why": "The waste operator includes diesel and AdBlue in a single published lot. Check delivery sites separately.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "ESTADO DO CEARA",
+        "market": "BR",
+        "publication": "2026-12-17",
+        "responseDate": "2027-01-11",
+        "titleMatch": "ARLA 32 → arla 32 (title)",
+        "reference": "07954480000179-1-028191/2026",
+        "officialNotice": "https://pncp.gov.br/app/editais/07954480000179/2026/28191"
+      },
+      "source": {
+        "publisher": "Ministério da Gestão e da Inovação em Serviços Públicos • Compras.gov.br and PNCP",
+        "licence": "Brazilian federal open data • retain attribution",
+        "terms": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm",
+        "record": "https://pncp.gov.br/api/consulta/v1/orgaos/07954480000179/compras/2026/28191"
+      },
+      "manualCheck": {
+        "route": "fuel_card",
+        "why": "The contracting authority names the Ceará finance department as the user of a managed station network.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    },
+    {
+      "searchResult": {
+        "buyer": "SWB Midden Twente",
+        "market": "NL",
+        "publication": "2026-12-02",
+        "responseDate": "2027-01-26",
+        "titleMatch": "AdBlue → adblue (title)",
+        "reference": "bfff930b-4809-420c-a919-f445e79ba805",
+        "officialNotice": "https://ted.europa.eu/en/notice/-/detail/838676-2026"
+      },
+      "source": {
+        "publisher": "Publications Office of the European Union • TED",
+        "licence": "EU procurement notice reuse",
+        "terms": "https://ted.europa.eu/en/legal-notice",
+        "record": "https://ted.europa.eu/en/notice/838676-2026/xml"
+      },
+      "manualCheck": {
+        "route": "combined_supply",
+        "why": "The single advertised lot covers alkylate fuel and AdBlue. Its value is for the combined contract.",
+        "crmAction": "Hold for buyer, eligibility, scope and closing time verification."
+      }
+    }
+  ]
+}

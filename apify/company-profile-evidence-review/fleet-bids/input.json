@@ -1,0 +1,20 @@
+{
+  "mode": "signals",
+  "days": 90,
+  "focus": "requests",
+  "products": [
+    "AdBlue",
+    "Ad Blue",
+    "ARLA 32",
+    "ARLA32",
+    "AUS 32",
+    "AUS32",
+    "diesel exhaust fluid",
+    "uro 32",
+    "fluido para escape",
+    "solução de ureia"
+  ],
+  "minLeadDays": 7,
+  "relevance": "title",
+  "limit": 25
+}

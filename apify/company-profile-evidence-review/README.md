@@ -91,6 +91,8 @@ Choose `apifmcpfactory--company-profile-evidence-review` from the tool list. The
 
 [Which of four GPU results would you send to a server supplier?](gpu-bids/) Check the source documents for a server, a high-performance computer, desktops and an office furniture contract. [Reuse the search input](gpu-bids/input.json).
 
+[Which fleet tender lists 100 packs of 20 litres?](fleet-bids/) Check seven notices, separate packaged supply from fuel cards, then reuse the search. [Exemplo em português](fleet-bids/brasil.md).
+
 1. Open the source link and confirm who is buying. A named organisation can also be a supplier.
 2. In the Apify run, open **Output**. Leave the account input blank if you want to compare accounts locally. Download `CRM-MATCH.html` and open the saved copy on your computer.
 3. Review the country, registry number and exclusions. Keep uncertain matches on hold. Use `CRM.csv` for account review and `CAMPAIGN-REVIEW.csv` for marketing review. A published notice gives you a research lead. Check permission separately before contacting anyone.
