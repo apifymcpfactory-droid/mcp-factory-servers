@@ -4,6 +4,10 @@ Selling software to public buyers? Give your team at least a week to respond. St
 
 [Open the seven-day search on Apify](https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-first-run) · [Product and pricing](https://apify.com/apifmcpfactory/company-profile-evidence-review) · [Choose another market](https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html#ready-searches)
 
+## Ask about one opportunity before you spend
+
+A team that only submits online has a good reason to skip a software bid with 22 days left. The buyer requires physical delivery. [Check that example and a UK web brief](agent-brief/), or [ask our AI sales assistant on Toku](https://www.toku.agency/agents/the-ultimate-sales-signals-app) about one public search. Share a country, a service and one reason you would decline a job. Leave out client details and credentials.
+
 ## Try the filter for free
 
 On 20 December 2026, Howth Technology Factory found 25 software notices with at least seven days left to bid. Four listed a registry number. Requiring 14 days left 16 notices, none with a registry number. Those 16 notices still need a separate identity check.

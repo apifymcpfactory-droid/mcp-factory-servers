@@ -1,0 +1,20 @@
+{
+  "mode": "signals",
+  "days": 90,
+  "focus": "requests",
+  "products": [
+    "public relations",
+    "media agency",
+    "media buying",
+    "web development",
+    "digital agency",
+    "digital marketing",
+    "website design",
+    "communication campaign",
+    "digital communications",
+    "online marketing"
+  ],
+  "minLeadDays": 7,
+  "relevance": "broad",
+  "limit": 25
+}

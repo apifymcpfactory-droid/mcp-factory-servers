@@ -1,0 +1,20 @@
+{
+  "mode": "signals",
+  "days": 90,
+  "focus": "requests",
+  "products": [
+    "artificial intelligence",
+    "inteligência artificial",
+    "inteligencia artificial",
+    "IA générative",
+    "chatbot",
+    "conversational AI",
+    "AI assistant",
+    "agentic AI",
+    "AI platform",
+    "KI-Plattform"
+  ],
+  "minLeadDays": 14,
+  "relevance": "title",
+  "limit": 25
+}
