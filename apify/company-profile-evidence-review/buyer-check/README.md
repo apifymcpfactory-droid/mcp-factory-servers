@@ -4,6 +4,12 @@
 
 [Get the three cases as JSON](cases.json) · [Change the deadline filter](https://howthtechnologyfactory.pro/insights/software-bids-crm-check.html#practice) · [Open the search on Apify](https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid)
 
+## Test a CSV import in three rows
+
+[Download the public buyer CSV](uk-buyers.csv) and open it in a test import. The three buyers are real. We added the procurement identifiers from the original records after the search. This is a practice file, separate from the app export.
+
+A safe import keeps all three rows, leaves all three company numbers blank and preserves each procurement ID with its `GB-PPON` scheme. Flag a missing company number if your system needs one. A procurement ID belongs in its own field. If your CRM has no such field, hold the row for review. Keep this test outside live customer lists.
+
 ## Start with the deadline
 
 On 20 December 2026 we ran a software search using a 90-day lookback and a minimum of seven days to respond. The studio run returned 25 notices in 10.8 seconds. That is one observed run, and response times vary. We then asked a different question. Which of those 25 would leave a supplier at least two weeks?
