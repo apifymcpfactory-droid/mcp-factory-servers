@@ -8,6 +8,7 @@ HTF Agentic publishes tools for website research, business checks, document proc
 
 Open any of these examples without an Apify account. Each points to its product and current Apify pricing.
 
+- [The Ultimate Sales Signals App | Find software bids](https://howthtechnologyfactory.pro/insights/software-bids-crm-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-bids) — Give your team 14 days to bid and see which of 25 real notices survive. [Connect through MCP](apify/company-profile-evidence-review/README.md).
 - [Check a promotion across storefronts](https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-storefront-drift-001&utm_content=github-readme-storefront-worksheet-01) — Download the worksheet and check one matching variant across authorised stores.
 - [Approve supplier spreadsheet changes](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-sheet-recon-001&utm_content=github-readme-sheet-preview-01#agent-sample) — Inspect a four-cell example before choosing which changes to apply.
 - [Keep existing jobs through an incomplete refresh](https://howthtechnologyfactory.pro/insights/?utm_source=github&utm_medium=referral&utm_campaign=htf-20261206-career-feed-001&utm_content=github-readme-career-replay-01#career-feed-replay) — Run a fictional replay and see how the importer handles an incomplete result.
