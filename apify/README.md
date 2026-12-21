@@ -16,7 +16,7 @@ Apify is the commercial destination for each product. The HTF guide is the secon
 - [IBAN Validator](iban-validator/README.md) — [Apify](https://apify.com/apifmcpfactory/iban-validator) · [HTF guide](https://howthtechnologyfactory.pro/products/iban-validator.html)
 - [Email & Domain Auth Checker](email-domain-checker/README.md) — [Apify](https://apify.com/apifmcpfactory/email-domain-checker) · [HTF guide](https://howthtechnologyfactory.pro/products/email-domain-checker.html)
 - [Domain Health Audit](domain-health-audit/README.md) — [Apify](https://apify.com/apifmcpfactory/domain-health-audit) · [HTF guide](https://howthtechnologyfactory.pro/products/domain-health-audit.html)
-- [Jobs API - All Sources](jobs-api-all-sources/README.md) — [Apify](https://apify.com/apifmcpfactory/jobs-api-all-sources) · [HTF guide](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html)
+- [The Ultimate Jobs App | Job board scraper and feeds](jobs-api-all-sources/README.md) — [Apify](https://apify.com/apifmcpfactory/jobs-api-all-sources) · [HTF guide](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html)
 - [Workday Jobs API](workday-jobs-api/README.md) — [Apify](https://apify.com/apifmcpfactory/workday-jobs-api) · [HTF guide](https://howthtechnologyfactory.pro/products/workday-jobs-api.html)
 - [Accenture Jobs API](accenture-jobs-api/README.md) — [Apify](https://apify.com/apifmcpfactory/accenture-jobs-api) · [HTF guide](https://howthtechnologyfactory.pro/products/accenture-jobs-api.html)
 - [Home Depot Jobs API](homedepot-jobs-api/README.md) — [Apify](https://apify.com/apifmcpfactory/homedepot-jobs-api) · [HTF guide](https://howthtechnologyfactory.pro/products/homedepot-jobs-api.html)

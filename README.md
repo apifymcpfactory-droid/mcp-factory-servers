@@ -6,6 +6,8 @@ HTF Agentic publishes tools for website research, business checks, document proc
 
 ## Try a worked example
 
+[The Ultimate Jobs App | Price a job board feed](skills/ultimate-jobs-app/SKILL.md) shows what the first import costs and what you pay when only 37 jobs are new. [Try 90 fictional days through Apify MCP](apify/jobs-api-all-sources/README.md).
+
 [The Ultimate Sales Signals App | Prepare a public bid search with an AI agent](skills/the-ultimate-sales-signals-app/SKILL.md) gives your agent ten searches and a no-login price preview. Look up the exact Actor before you authorise a run.
 
 Open any of these examples without an Apify account. Each points to its product and current Apify pricing.
