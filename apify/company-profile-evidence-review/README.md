@@ -87,6 +87,8 @@ Choose `apifmcpfactory--company-profile-evidence-review` from the tool list. The
 
 ## Check the buyer before updating a CRM
 
+[Check three UK buyers with missing company numbers](buyer-check/) · [Get the evidence and practice cases as JSON](buyer-check/cases.json). Each official record identifies the buyer in the UK procurement system. The examples show when to hold a CRM match.
+
 1. Open the source link and confirm who is buying. A named organisation can also be a supplier.
 2. In the Apify run, open **Output**. Leave the account input blank if you want to compare accounts locally. Download `CRM-MATCH.html` and open the saved copy on your computer.
 3. Review the country, registry number and exclusions. Keep uncertain matches on hold. Use `CRM.csv` for account review and `CAMPAIGN-REVIEW.csv` for marketing review. A published notice gives you a research lead. Check permission separately before contacting anyone.

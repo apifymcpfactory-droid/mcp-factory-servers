@@ -1,0 +1,98 @@
+{
+  "product": "The Ultimate Sales Signals App",
+  "publisher": "Howth Technology Factory",
+  "sampleAsOf": "2026-12-20",
+  "sourceRechecked": "2026-12-21",
+  "scope": "All three UK notices in the 16-record subset of a 25-record studio test. Public contracting authorities only. No private CRM data.",
+  "selection": {
+    "sampleSize": 25,
+    "daysLeftAtLeast": 14,
+    "noticesMeetingWindow": 16,
+    "companyNumberPopulatedInSubset": 0,
+    "country": "GB",
+    "ukNotices": 3
+  },
+  "source": "UK Cabinet Office, Find a Tender. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "schemeGuide": "https://www.gov.uk/government/publications/procurement-act-2023-short-guides/contracting-authorities-an-overview-of-the-central-digital-platform-the-enhanced-find-a-tender-service-html",
+  "method": "Read buyer.id from the compiled release, locate one party with that ID and buyer role, and keep its identifier scheme with its identifier. Compare the buyer name and country separately. Verify amendments when using live data.",
+  "limit": "The UK public procurement organisation number is a separate identifier. Never copy it into a Companies House field. No account update or outreach is authorised by these records.",
+  "records": [
+    {
+      "notice": "115343-2026",
+      "title": "Design, Print and Postage Garden Waste Permits, Including Associated Software Package",
+      "noticeUrl": "https://www.find-tender.service.gov.uk/Notice/115343-2026",
+      "recordUrl": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cbad",
+      "noticeCountry": "GB",
+      "sampleCompany": "Dudley Metropolitan Borough Council",
+      "sampleCompanyId": "",
+      "sampleDaysLeft": 16,
+      "officialBuyer": {
+        "role": "buyer",
+        "name": "Dudley Metropolitan Borough Council",
+        "scheme": "GB-PPON",
+        "id": "PWYJ-3537-GLBW",
+        "fullId": "GB-PPON-PWYJ-3537-GLBW"
+      },
+      "snapshotClosingTime": "2027-01-05T13:00:00Z",
+      "automaticCompanyMatch": false
+    },
+    {
+      "notice": "112806-2026",
+      "title": "Sterile Services: Track and Trace Software | 7556/27",
+      "noticeUrl": "https://www.find-tender.service.gov.uk/Notice/112806-2026",
+      "recordUrl": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07c633",
+      "noticeCountry": "GB",
+      "sampleCompany": "Guy's and St Thomas' NHS Foundation Trust",
+      "sampleCompanyId": "",
+      "sampleDaysLeft": 17,
+      "officialBuyer": {
+        "role": "buyer",
+        "name": "Guy's and St Thomas' NHS Foundation Trust",
+        "scheme": "GB-PPON",
+        "id": "PDZC-6438-DGPX",
+        "fullId": "GB-PPON-PDZC-6438-DGPX"
+      },
+      "snapshotClosingTime": "2027-01-06T12:00:00Z",
+      "automaticCompanyMatch": false
+    },
+    {
+      "notice": "110730-2026",
+      "title": "Education Software",
+      "noticeUrl": "https://www.find-tender.service.gov.uk/Notice/110730-2026",
+      "recordUrl": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-0694ca",
+      "noticeCountry": "GB",
+      "sampleCompany": "Milton Keynes City Council",
+      "sampleCompanyId": "",
+      "sampleDaysLeft": 19,
+      "officialBuyer": {
+        "role": "buyer",
+        "name": "Milton Keynes City Council",
+        "scheme": "GB-PPON",
+        "id": "PLDZ-6131-PWZH",
+        "fullId": "GB-PPON-PLDZ-6131-PWZH"
+      },
+      "snapshotClosingTime": "2027-01-08T12:00:00+00:00",
+      "automaticCompanyMatch": false
+    }
+  ],
+  "fictionalChecks": [
+    {
+      "notice": "115343-2026",
+      "case": "One CRM account has the same legal name and country but no buyer identifier.",
+      "expected": "Hold for identity evidence."
+    },
+    {
+      "notice": "112806-2026",
+      "case": "The CRM has the same characters in a field intended for another identifier scheme.",
+      "expected": "Hold. Never equate values from different schemes."
+    },
+    {
+      "notice": "110730-2026",
+      "case": "One account has the matching buyer name, country, scheme and identifier. The account is excluded from outreach.",
+      "expected": "Keep the exclusion active. Do not send a message."
+    }
+  ],
+  "apifyExample": "https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid",
+  "pricing": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing"
+}
