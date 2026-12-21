@@ -6,6 +6,8 @@ HTF Agentic publishes tools for website research, business checks, document proc
 
 ## Try a worked example
 
+[The Ultimate Sales Signals App | Prepare a public bid search with an AI agent](skills/the-ultimate-sales-signals-app/SKILL.md) gives your agent ten searches and a no-login price preview. Look up the exact Actor before you authorise a run.
+
 Open any of these examples without an Apify account. Each points to its product and current Apify pricing.
 
 - [The Ultimate Sales Signals App | Find software bids](https://howthtechnologyfactory.pro/insights/software-bids-crm-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-bids) — Give your team 14 days to bid and see which of 25 real notices survive. [Connect through MCP](apify/company-profile-evidence-review/README.md).

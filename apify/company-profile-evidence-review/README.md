@@ -12,6 +12,18 @@ Change the time limit, check the source records and try three fictional accounts
 
 [English](https://howthtechnologyfactory.pro/insights/software-bids-crm-check.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-practice-en) · [Español](https://howthtechnologyfactory.pro/insights/licitaciones-software-crm.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-practice-es) · [Português do Brasil](https://howthtechnologyfactory.pro/insights/licitacoes-software-crm.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=mcp-practice-pt-br)
 
+## Let your agent check the price first
+
+An agent can [prepare one search](../../skills/the-ultimate-sales-signals-app/SKILL.md) without a login. Ask it to show the filters, the current report price and one capped request. The preview makes no purchase, sends no account list and starts no Actor run. A live search uses the buyer’s own authorised Apify connection.
+
+For example, ask “Which software bids leave us two weeks to respond? Show me the price and the exact search first.” To see that preview locally, run this from the repository root with Python 3.9 or later.
+
+```sh
+python3 skills/the-ultimate-sales-signals-app/scripts/preview.py software-bids --days-left 14
+```
+
+[Browse ten ready searches](../../skills/the-ultimate-sales-signals-app/scripts/searches.json) · [Check the official MCP record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fcompany-profile-evidence-review/versions/latest) · [Watch the three examples](https://www.youtube.com/playlist?list=PLUptNjZq48Jc)
+
 ## Find current notices
 
 Ask your MCP client to prepare a search before approving a run.
