@@ -20,6 +20,8 @@ Check [current pricing](https://apify.com/apifmcpfactory/jobs-api-all-sources/pr
 
 Allow up to 500 new or changed jobs per update and 5,000 listings per saved board. Availability depends on sources and filters. Keep the same board ID for the same board. Separate unrelated boards.
 
+[Share an estimate with the board owner](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html#job-fees-2000-100). The last two numbers in the link are new jobs on day 1 (0 to 5,000) and new jobs each day for the next 29 days (0 to 500). Use digits only. For example, `#job-fees-500-37` means 500 jobs and then 37 per day. Only include those numbers. Sharing an estimate does not authorise a run or payment.
+
 ## Try 90 fictional days
 
 Connect the Apify MCP server at `https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources` through the client's secure Apify sign-in. Keep account tokens in the client's credential store. Never paste them into a post, a prompt or a job description.
@@ -34,6 +36,8 @@ Save the run ID. If the run is still in progress, check that same ID with `get-a
 
 1. In `DELIVERY.json`, look for `status` equal to `complete`, `mode` equal to `example` and `accepted` equal to 0.
 2. In `SUMMARY.json`, check that `practice.days` contains 90 days and `practice.externalRequests` is 0. An empty table of live vacancies is expected.
+
+An empty table alone proves nothing. [Check a real practice receipt and eight failed examples](https://howthtechnologyfactory.pro/assets/ultimate-jobs/check-practice.json). Require every day from 1 to 90 exactly once. A missing count is unknown. In the Apify run record, confirm that `chargedEventCounts["job-returned"]` is 0.
 
 If a check fails, report what happened. Never switch from practice to a paid run to resolve it.
 
