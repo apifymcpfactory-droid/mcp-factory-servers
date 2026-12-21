@@ -12,6 +12,10 @@ A team that only submits online has a good reason to skip a software bid with 22
 
 Two Canadian office furniture notices share a buyer, a title and a closing date. They have separate delivery destinations and different solicitation numbers. [Test a CRM import with four real notices](furniture-crm/) before merging any opportunities.
 
+## Check a funding signal before assigning an account
+
+Two filings say $200,000. Only one reports that much sold. [Try the four-row SEC Form D exercise](form-d-crm/) and see which two companies meet the example sales research threshold.
+
 ## Try the filter for free
 
 On 20 December 2026, Howth Technology Factory found 25 software notices with at least seven days left to bid. Four listed a registry number. Requiring 14 days left 16 notices, none with a registry number. Those 16 notices still need a separate identity check.

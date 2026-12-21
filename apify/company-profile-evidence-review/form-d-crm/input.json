@@ -1,0 +1,10 @@
+{
+  "mode": "signals",
+  "days": 90,
+  "focus": "us-filings",
+  "products": [
+    "Form D"
+  ],
+  "relevance": "literal",
+  "limit": 25
+}
