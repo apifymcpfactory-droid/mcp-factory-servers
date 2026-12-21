@@ -1,10 +1,12 @@
-# EU Procurement Lead Review through MCP
+# The Ultimate Tenders App | Tender Search & Bid Prep
 
-Published by **HTF Agentic**.
+Published by **Howth Technology Factory**. The original EU Procurement Lead Review connection and Actor ID still work.
 
-Review published EU tenders by CPV and prioritise leads by the original tender dates.
+Two tenders close on the same day. One supplier needs paperwork in December. Which supplier gets the reminder?
 
-[Open the product on Apify](https://apify.com/apifmcpfactory/eu-procurement-lead-review) · [HTF product guide](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html)
+- [Try the three cases](https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=github&utm_medium=referral&utm_campaign=uta-agents&utm_content=deadline-cases) or [read the cases and six example inputs as JSON](https://howthtechnologyfactory.pro/assets/tenders/agent-examples.json).
+- [Use the free tender deadline skill](../../skills/check-tender-deadlines/SKILL.md) with an agent. Check the original notice first, then compare the affected field with the latest amendment.
+- [Open The Ultimate Tenders App on Apify](https://apify.com/apifmcpfactory/eu-procurement-lead-review) · [Check costs and coverage](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?utm_source=github&utm_medium=referral&utm_campaign=uta-agents&utm_content=mcp-guide#agent-check)
 
 ## Connect
 
@@ -41,28 +43,33 @@ If your client supports custom headers, an Apify API token can be used instead. 
 }
 ```
 
-## First useful result
+## Test a decision before spending
 
-1. Open the Apify product page above and check its current inputs, limits and pricing.
-2. Connect and let your client discover the selected Actor's live tool schema.
-3. Supply inputs appropriate to the task described above. Ask the client to show the proposed inputs and explain any billable action before execution.
-4. Inspect the returned result and the run in your Apify account. Follow the product documentation for its output format and interpretation.
+Ask your agent to explain why the same date produces two different actions. Give it the UK notices for [Dundee](https://www.find-tender.service.gov.uk/Notice/112078-2026) and [ESPO](https://www.find-tender.service.gov.uk/Notice/119758-2026) and request the buyer, lot, bid deadline, earlier action and link for each line.
 
-A useful starting request is: “Inspect the schema for EU Procurement Lead Review, explain the required inputs, and help me prepare one bounded run. Show the inputs for my review before running it.”
+The 21 December 2026 check found that Dundee extended bidding to noon GMT on 29 January 2027. ESPO's bid deadline was also noon on 29 January. The earlier recommendation to return confidentiality paperwork before 16:00 GMT on 23 December applies to ESPO. Read any later changes before relying on these dates.
 
-The discovery check reported these input field names: `cpvCode`, `maxNotices`, `reviewDays`, `waitSecs`. Query the live schema for types, required values and current limits.
+## Check your own UK procedures
 
-## Costs and data
+[Preview the UK search](https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes) or supply this input to the Apify MCP tool `apifmcpfactory--eu-procurement-lead-review`. Replace the two public procedure IDs with up to ten of your own.
 
-Connecting through this configuration does not include free Actor usage. Actor charges and relevant platform usage are billed to the Apify account you authorize, according to its current pricing and account terms. Review those charges before running a tool; do not assume a directory's free listing means the product is free.
+```json
+{"view":"opportunities","sources":"uk","watch":"ocds-h6vhtk-0682a3,ocds-h6vhtk-065882","maxNotices":10}
+```
 
-Requests and inputs go to Apify and are processed by the selected Actor. This is a hosted connection, not local-only processing. Use inputs you are entitled to process and review the product's stated data-handling limits.
+## Cost and approval
+
+A saved expanded briefing with 1 to 250 results costs US$0.02. A saved Classic TED report with 1 to 50 results costs US$0.005. Repeat and partial reports with results count. An empty search has no report fee. Separate service or plan costs may apply.
+
+Show the proposed inputs, cost and current terms to the buyer before any paid run. The buyer's account pays for use. [Apify also offers prepaid access](https://docs.apify.com/agents/payments) with a US$1 minimum funding amount. Confirm the buyer's budget and token expiry. Never place a payment credential or account token in a message.
+
+Use public notice IDs and non-confidential search terms. The Actor processes inputs on Apify. Review any coverage gaps and retain the buyer's notice and amendment links with your decision.
 
 ## Verification and recovery
 
-Authenticated MCP initialization and tool discovery passed on 2026-12-06T11:11:59.399Z. The Actor tool was present in the returned tool catalogue. This distribution check did not invoke the Actor, validate paid execution, or certify output accuracy. It is not a test of every MCP client.
+We confirmed the tool name and input schema through Apify MCP on 21 December 2026. We checked all six example inputs against that schema. This discovery check did not start a paid run.
 
-If connection fails, confirm the exact URL, reconnect OAuth or check your local token, then refresh tool discovery. If execution fails, inspect the Apify run's error and product limits before retrying; a new run may incur another charge. Never send your token to support.
+If the connection fails, check the selected Actor URL and OAuth credentials. If a run stalls, check its ID and dataset before retrying. Another run may create a second charge. Keep credentials out of support requests.
 
 ## Documentation and support
 
@@ -70,6 +77,6 @@ If connection fails, confirm the exact URL, reconnect OAuth or check your local 
 - [HTF guide](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html)
 - [Product support](https://apify.com/apifmcpfactory/eu-procurement-lead-review/issues)
 - [Apify MCP connection documentation](https://docs.apify.com/mcp)
-- [Other HTF Agentic Actor connections](../README.md)
+- [Other Howth Technology Factory Actor connections](../README.md)
 
 These files document the hosted product and its connection configuration. They are not the product's implementation source or a separately hosted MCP server.

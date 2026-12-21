@@ -8,6 +8,8 @@ HTF Agentic publishes tools for website research, business checks, document proc
 
 [The Ultimate Jobs App | Price a job board feed](skills/ultimate-jobs-app/SKILL.md) shows what the first import costs and what you pay when only 37 jobs are new. [Try 90 fictional days through Apify MCP](apify/jobs-api-all-sources/README.md).
 
+[The Ultimate Tenders App | Check a bid deadline](skills/check-tender-deadlines/SKILL.md) gives your agent three public cases. [Try the test](https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=github&utm_medium=referral&utm_campaign=uta-agents&utm_content=studio-skill) or [review a UK search on Apify](https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes).
+
 [The Ultimate Sales Signals App | Prepare a public bid search with an AI agent](skills/the-ultimate-sales-signals-app/SKILL.md) gives your agent ten searches and a no-login price preview. Look up the exact Actor before you authorise a run.
 
 Open any of these examples without an Apify account. Each points to its product and current Apify pricing.

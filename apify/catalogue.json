@@ -727,16 +727,16 @@
     {
       "actor": "apifmcpfactory/eu-procurement-lead-review",
       "slug": "eu-procurement-lead-review",
-      "title": "EU Procurement Lead Review",
-      "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates.",
-      "publisher": "HTF Agentic",
+      "title": "The Ultimate Tenders App | Tender Search & Bid Prep",
+      "description": "Find public tenders, check bid deadlines and review amendments on TED, UK Find a Tender and SAM.gov.",
+      "publisher": "Howth Technology Factory",
       "primaryUrl": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
       "websiteUrl": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
       "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
       "documentationPath": "apify/eu-procurement-lead-review/README.md",
       "discovery": {
         "verified": true,
-        "checkedAt": "2026-12-06T11:11:59.399Z",
+        "checkedAt": "2026-12-21T09:49:40Z",
         "expectedTool": "apifmcpfactory--eu-procurement-lead-review",
         "actorToolExposed": true,
         "executionTestedByDistributionAudit": false
