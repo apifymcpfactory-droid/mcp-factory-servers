@@ -1,0 +1,99 @@
+{
+  "title": "The Ultimate Sales Signals App | Check a funding trigger before a CRM update",
+  "checked_on": "2026-12-21",
+  "purpose": "Two examples for a hypothetical CRM vendor. We checked the public SEC forms separately and supplied the threshold assessments. No account data, messages or CRM writes.",
+  "reviewer": {
+    "tool": "score_buying_signal_evidence",
+    "guide": "https://intakra.com/agents",
+    "card": "https://intakra.com/.well-known/agent-card.json",
+    "card_version": "3.3.0",
+    "method": "A2A 1.0",
+    "replay": "Copy just one input object to the public scoring tool. The draft_result contains selected observed fields plus our decision not to authorise contact. No tool call is required to read these examples."
+  },
+  "examples": [
+    {
+      "input": {
+        "account": {
+          "name": "Mondio Robotics, Inc."
+        },
+        "vendor": {
+          "offer": "CRM implementation and data quality reviews for growing companies",
+          "idealCustomerProfile": "Technology issuers reporting at least USD 100000 sold in the selected Form D, with a specific CRM project to verify"
+        },
+        "fitCriteria": [
+          {
+            "criterion": "At least $100,000 sold reported on this form",
+            "assessment": "mismatch",
+            "evidence": "Item 13 reported $50,000 sold. The offering amount was $200,000.",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170828/000217082826000001/xslFormDX01/primary_doc.xml"
+          },
+          {
+            "criterion": "Evidence of a CRM project",
+            "assessment": "unknown",
+            "evidence": "No current CRM project or purchasing authority was established by this filing."
+          }
+        ],
+        "signals": [
+          {
+            "kind": "funding",
+            "evidence": "The issuer filed a Form D on 18 Dec 2026. Its reported date of first sale is 2026-12-15.",
+            "observedAt": "2026-12-18",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170828/000217082826000001/xslFormDX01/primary_doc.xml",
+            "relevanceToOffer": "A filing is a reason to check whether the business needs help with its sales systems. It gives no evidence that it is buying these services.",
+            "confidence": "high"
+          }
+        ],
+        "asOfDate": "2026-12-21"
+      },
+      "draft_result": {
+        "disposition": "deprioritize",
+        "priority": 40,
+        "requiresHumanReview": true,
+        "sourceVerificationPerformed": false,
+        "contactAuthorised": false
+      }
+    },
+    {
+      "input": {
+        "account": {
+          "name": "Averion Analytics Inc."
+        },
+        "vendor": {
+          "offer": "CRM implementation and data quality reviews for growing companies",
+          "idealCustomerProfile": "Technology issuers reporting at least USD 100000 sold in the selected Form D, with a specific CRM project to verify"
+        },
+        "fitCriteria": [
+          {
+            "criterion": "At least $100,000 sold reported on this form",
+            "assessment": "match",
+            "evidence": "Item 13 reported $200,000 sold. The offering amount was indefinite.",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171245/000217124526000001/xslFormDX01/primary_doc.xml"
+          },
+          {
+            "criterion": "Evidence of a CRM project",
+            "assessment": "unknown",
+            "evidence": "No current CRM project or purchasing authority was established by this filing."
+          }
+        ],
+        "signals": [
+          {
+            "kind": "funding",
+            "evidence": "The issuer filed a Form D on 18 Dec 2026. Its reported date of first sale is 2026-12-11.",
+            "observedAt": "2026-12-18",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171245/000217124526000001/xslFormDX01/primary_doc.xml",
+            "relevanceToOffer": "A filing is a reason to check whether the business needs help with its sales systems. It gives no evidence that it is buying these services.",
+            "confidence": "high"
+          }
+        ],
+        "asOfDate": "2026-12-21"
+      },
+      "draft_result": {
+        "disposition": "verify",
+        "priority": 62,
+        "requiresHumanReview": true,
+        "sourceVerificationPerformed": false,
+        "contactAuthorised": false
+      }
+    }
+  ]
+}

@@ -34,6 +34,15 @@ We selected four examples from the 25 returned rows to demonstrate a field choic
 
 The search covers selected corporate filers, excludes amendments and some fund names, and can lag a new quarter. US identifies the filing market. Account matching is disabled for this source. See [SEC data access](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data) and the [SEC’s Form D FAQ](https://www.sec.gov/about/divisions-offices/division-corporation-finance/frequently-asked-questions-answers-form-d).
 
+## Give the next agent a fact it can check
+
+[See the two agent inputs and draft results](agent-review.json). We tried the same example rule with [Intakra’s public evidence scorer](https://intakra.com/agents) on 21 December 2026. We supplied the amount checks ourselves and marked the need for a CRM project as unknown.
+
+- Mondio Robotics received the draft decision `deprioritize` with a priority score of 40/100.
+- Averion Analytics received `verify` with a priority score of 62/100.
+
+The scorer used only our inputs. It did not open the filings or verify a purchase. Both records still require a human decision. These numbers illustrate one set of criteria and carry no probability of a sale. The scorer is a separate service.
+
 ## Try a current search
 
 [Open The Ultimate Sales Signals App on Apify](https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/us-form-d-filing-signals?utm_source=github&utm_medium=referral&utm_campaign=htf-20261220-signals-01&utm_content=form-d-crm). A report of up to 25 new or changed signals costs US$0.01, including watch and hold records. Save the history and pass it back with the same filters. An empty result or wholly unchanged repeat has no report fee. Apify Free allows three reports per account per UTC month across signals and matched Wikidata checks. [Platform charges and separate check fees may apply](https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing).
