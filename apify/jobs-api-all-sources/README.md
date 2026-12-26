@@ -8,6 +8,10 @@ Howth Technology Factory built this for job board owners. Check up to 500 new or
 
 A nursing board has 12 jobs and two paid adverts. One morning the feed goes blank. [See day 6 without signing in](https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html). A failed check leaves the 12 jobs for review. Then try day 37 to see why a known closing date still matters.
 
+## Would you send an $88,000 job to the $100,000 list?
+
+The top of the range is $126,000. The starting salary still misses the cut. [Try the n8n example](./n8n-editor-check/) to check pay, work locations and repeated listings before your next alert. The example uses fictional jobs and doesn’t need an Apify account.
+
 ## Quote the first import and the repeat
 
 A paid Apify plan is required for live jobs. At $0.0009 in job fees per eligible new job, adding 500 new jobs costs $0.45. If the next refresh adds 37 new jobs and the others are unchanged and remembered, that update costs $0.0333 in job fees. Reuse the same saved board ID. The plan is separate. The original Jobs API charges each returned row.

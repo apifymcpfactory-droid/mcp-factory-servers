@@ -1,0 +1,13 @@
+﻿Queue,Next check,Reference,Role,Employer,Starting pay,Currency,Period,Work restriction in source,Rows for reference,Review date,Batch
+Resolve versions,"Same reference, different details. Compare the originals before using either.",P09,Check both versions,,,,,,2,2026-12-20,Fictional practice
+Hold,Check the exact closing time and time zone before the alert goes out.,P11,Research associate,Blue Larch Example Studio,108000,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Hold,Check the source terms or review flag before considering this listing.,P12,Technical support lead,Blue Larch Example Studio,108000,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Check location,Where can the applicant live? The country tag alone does not answer this.,P02,Data engineer,Blue Larch Example Studio,108000,USD,year,,1,2026-12-20,Fictional practice
+Check pay,No reliable starting figure. Check the original range.,P10,Release manager,Blue Larch Example Studio,,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Editor review,"Read the location restrictions. Check availability, application link, source terms and closing time.",P01,Data engineer,Blue Larch Example Studio,108000,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Editor review,"Read the location restrictions. Check availability, application link, source terms and closing time.",P07,Technical writer,Blue Larch Example Studio,100000,USD,year,"United States, except Alaska",2,2026-12-20,Fictional practice
+Leave out,This figure is not annual. Do not invent hours or weeks.,P03,Day shift engineer,Blue Larch Example Studio,58,USD,hour,Arizona only,1,2026-12-20,Fictional practice
+Leave out,Different currency. No exchange rate has been assumed.,P04,Editor,Fictional Oak Press,108000,CAD,year,Arizona only,1,2026-12-20,Fictional practice
+Leave out,"Starting pay falls below the promise, even if the top of the range meets it.",P05,News editor,Blue Larch Example Studio,88000,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Leave out,A closing or display date has passed. Keep the original board unchanged.,P06,Learning designer,Fictional Alder Academy,108000,USD,year,Arizona only,1,2026-12-20,Fictional practice
+Leave out,Different working pattern.,P08,Conference manager,Blue Larch Example Studio,108000,USD,year,Arizona only,1,2026-12-20,Fictional practice

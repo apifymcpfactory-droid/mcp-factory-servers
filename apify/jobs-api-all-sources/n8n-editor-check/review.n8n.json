@@ -1,0 +1,156 @@
+{
+  "name": "The Ultimate Jobs App | Check a remote salary alert before sending it",
+  "nodes": [
+    {
+      "name": "Try the editor check",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "id": "0d80d5a0-2ea1-5048-812f-3e21c8b13149",
+      "position": [
+        40,
+        220
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Read 14 fictional rows",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id": "7e23af33-1c4e-582e-b54c-d72cd75195c8",
+      "position": [
+        302,
+        220
+      ],
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/apifymcpfactory-droid/mcp-factory-servers/main/apify/jobs-api-all-sources/n8n-editor-check/practice.json",
+        "method": "GET",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Check the promises in the alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id": "1b4e4c85-d65b-5831-93f9-7ad3e8be2248",
+      "position": [
+        608,
+        220
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Manual editorial check for one batch. Never publishes or sends anything.\n// Change these four values to fit the annual-pay promise on your board.\nconst country = 'US';\nconst working = 'Remote';\nconst currency = 'USD';\nconst floor = 100000;\nif (!/^[A-Z]{2}$/.test(country) || !/^[A-Z]{3}$/.test(currency) ||\n    !['Remote','Hybrid','On site'].includes(working) || !Number.isFinite(floor) || floor < 0) {\n  throw new Error('Check the country, working pattern, currency and pay floor.');\n}\nconst input = $input.all().map(i => i.json);\nconst single = input.length === 1 ? input[0] : null;\nconst practice = !!(single && single.example === 'HTF-fictional-editor-01' && Array.isArray(single.jobs));\nconst feed = practice ? single.jobs : input;\nif (!feed.length || feed.length > 500 || !feed.every(r => r && typeof r === 'object' &&\n    typeof r.jobId === 'string' && /^[A-Za-z0-9._-]{1,80}$/.test(r.jobId))) {\n  throw new Error('Use 1–500 complete dataset rows with a jobId. Keep the existing board unchanged.');\n}\nconst today = practice ? '2026-12-20' : new Date().toISOString().slice(0,10);\nconst around = s => typeof s === 'string' ? s.replace(/[\\u0000-\\u001f\\u007f\\u200b-\\u200f\\u202a-\\u202e\\u2066-\\u2069\\ufeff]+/g,' ').replace(/\\s+/g,' ').trim() : '';\nfunction cell(s) {\n  const clean = around(s).slice(0,220);\n  if (/https?:\\/\\/|www\\.|[\\w.+-]+@[\\w.-]+/i.test(clean)) return '[check original]';\n  return /^[=+\\-@＝＋－＠]/.test(clean) ? \"'\"+clean : clean;\n}\nfunction datePart(s) {\n  const v=around(s);\n  const x=v.slice(0,10);\n  if (!/^\\d{4}-\\d\\d-\\d\\d(?:T|$)/.test(v) || isNaN(Date.parse(x))) return '';\n  return new Date(x).toISOString().slice(0,10)===x ? x : '';\n}\nfunction classify(j, conflict) {\n  if (conflict) return ['Resolve versions', 'Same reference, different details. Compare the originals before using either.'];\n  if (j.discoveryOnly===true || j.requiresReview===true) return ['Hold', 'Check the source terms or review flag before considering this listing.'];\n  const days=[j.closes,j.displayUntil].filter(x=>x!=null && x!=='');\n  if (days.some(d=>!datePart(d))) return ['Hold','Check the closing date or last display date in the original.'];\n  if (days.some(d=>datePart(d)<today)) return ['Leave out','A closing or display date has passed. Keep the original board unchanged.'];\n  if (days.some(d=>datePart(d)===today)) return ['Hold','Check the exact closing time and time zone before the alert goes out.'];\n  if (!around(j.title) || !around(j.employer)) return ['Hold','Check who is hiring and the exact job title.'];\n  if (!Array.isArray(j.countryCodes) || !j.countryCodes.length) return ['Check location','Find the country in the original advert.'];\n  if (!j.countryCodes.includes(country)) return ['Leave out','Outside this country selection.'];\n  if (!['Remote','Hybrid','On site'].includes(j.workplace)) return ['Check location','No clear working pattern.'];\n  if (j.workplace!==working) return ['Leave out','Different working pattern.'];\n  if (!around(j.payPeriod) || !around(j.currency)) return ['Check pay','Find the currency and period in the original advert.'];\n  if (j.payPeriod!=='year') return ['Leave out','This figure is not annual. Do not invent hours or weeks.'];\n  if (j.currency!==currency) return ['Leave out','Different currency. No exchange rate has been assumed.'];\n  if (!Number.isFinite(j.salaryMin) || j.salaryMin<=0 ||\n      (j.salaryMax!=null && (!Number.isFinite(j.salaryMax) || j.salaryMax<j.salaryMin))) {\n    return ['Check pay','No reliable starting figure. Check the original range.'];\n  }\n  if (j.salaryMin<floor) return ['Leave out','Starting pay falls below the promise, even if the top of the range meets it.'];\n  if (working==='Remote' && !around(j.remoteScope)) return ['Check location','Where can the applicant live? The country tag alone does not answer this.'];\n  return ['Editor review','Read the location restrictions. Check availability, application link, source terms and closing time.'];\n}\nconst groups = new Map();\nfor (const row of feed) {\n  const fingerprint = JSON.stringify([row.employer,row.title,row.countryCodes,row.workplace,row.remoteScope,\n    row.salaryMin,row.salaryMax,row.currency,row.payPeriod,row.displayUntil,row.closes,row.deadline,\n    row.url,row.applyUrl,row.linkCheck,row.requiresReview,row.discoveryOnly,row.employment,row.reference,\n    row.sourceId,row.sourceRef,row.salary,row.location,row.posted,row.change,row.boardAction,row.reviewAction,row.reuseBasis]);\n  if (!groups.has(row.jobId)) groups.set(row.jobId,{row, fingerprint, conflict:false, count:0});\n  const group=groups.get(row.jobId);\n  group.count++;\n  if (group.fingerprint!==fingerprint) group.conflict=true;\n}\nconst results=[];\nfor (const {row,conflict,count} of groups.values()) {\n  const [queue,reason]=classify(row,conflict);\n  results.push({json:{\n    'Queue':queue,'Next check':reason,'Reference':cell(row.jobId),\n    'Role':conflict?'Check both versions':cell(row.title),\n    'Employer':conflict?'':cell(row.employer),\n    'Starting pay':!conflict&&Number.isFinite(row.salaryMin)&&Number.isFinite(row.salaryMax??row.salaryMin)&&row.salaryMin>0&&row.salaryMin<=(row.salaryMax??row.salaryMin)?row.salaryMin:'',\n    'Currency':conflict?'':cell(row.currency),'Period':conflict?'':cell(row.payPeriod),\n    'Work restriction in source':conflict?'':cell(row.remoteScope),\n    'Rows for reference':count,'Review date':today,\n    'Batch':practice?'Fictional practice':'User dataset'\n  }});\n}\nconst order=['Resolve versions','Hold','Check location','Check pay','Editor review','Leave out'];\nreturn results.sort((a,b)=>order.indexOf(a.json.Queue)-order.indexOf(b.json.Queue));\n"
+      }
+    },
+    {
+      "name": "Download the review list",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "id": "e288e093-1de5-54b0-b959-b8d270c8c263",
+      "position": [
+        900,
+        220
+      ],
+      "parameters": {
+        "operation": "csv",
+        "options": {
+          "fileName": "job-board-review.csv",
+          "headerRow": true
+        }
+      }
+    },
+    {
+      "name": "Practice first",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "id": "c37a95a6-76e3-5850-bcac-f0b65a7454f9",
+      "position": [
+        -32,
+        -53
+      ],
+      "parameters": {
+        "color": 5,
+        "width": 517,
+        "height": 213,
+        "content": "## 1   Try the example\nClick **Execute workflow**. The first step reads one public practice file from GitHub. All 14 rows are invented. The review date is 20 December 2026.\n\nThis file never starts a paid run, changes your job board or emails anyone."
+      }
+    },
+    {
+      "name": "What to look for",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "id": "000e58df-f537-5e9f-b79e-1fb75a4eca61",
+      "position": [
+        515,
+        -53
+      ],
+      "parameters": {
+        "color": 3,
+        "width": 608,
+        "height": 213,
+        "content": "## 2   Read the last step\nOpen **Download the review list** and save the CSV. Look for 12 references. P07 repeats once. P09 gives two different work locations. P01 and P02 have the same title but need different checks.\n\nNo row goes straight to your readers."
+      }
+    },
+    {
+      "name": "Your own completed run",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "id": "f6ff6d74-1362-51b5-9789-bec1cc2dd8d3",
+      "position": [
+        -32,
+        427
+      ],
+      "parameters": {
+        "color": 4,
+        "width": 1155,
+        "height": 197,
+        "content": "## 3   Use a completed dataset in a separate copy\nChange the country, work pattern, currency and pay floor at the top of the Code step. Use annual starting pay. Replace the practice request with **Apify → Get Dataset Items** for a completed run of [The Ultimate Jobs App](https://apify.com/apifmcpfactory/jobs-api-all-sources). Connect the dataset step directly to the check. Pass one row per item, up to 500. Keep credentials inside n8n.\n\nHowth Technology Factory sells the app. Live job runs need a paid Apify plan. [Change the filters on a historical sample](https://howthtechnologyfactory.pro/insights/job-board-feed-filters.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261226-jobs-fit-01&utm_content=uja-fit-n8n-26#mix/US/Remote/year/USD)."
+      }
+    }
+  ],
+  "connections": {
+    "Try the editor check": {
+      "main": [
+        [
+          {
+            "node": "Read 14 fictional rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read 14 fictional rows": {
+      "main": [
+        [
+          {
+            "node": "Check the promises in the alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check the promises in the alert": {
+      "main": [
+        [
+          {
+            "node": "Download the review list",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

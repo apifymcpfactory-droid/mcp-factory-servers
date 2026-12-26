@@ -1,0 +1,244 @@
+{
+  "example": "HTF-fictional-editor-01",
+  "notice": "Every job, company and pay amount in this practice file is invented. The review date is 20 December 2026.",
+  "jobs": [
+    {
+      "jobId": "P01",
+      "title": "Data engineer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P02",
+      "title": "Data engineer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": null,
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P03",
+      "title": "Day shift engineer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 58,
+      "salaryMax": 68,
+      "currency": "USD",
+      "payPeriod": "hour",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P04",
+      "title": "Editor",
+      "employer": "Fictional Oak Press",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "CAD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P05",
+      "title": "News editor",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 88000,
+      "salaryMax": 126000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P06",
+      "title": "Learning designer",
+      "employer": "Fictional Alder Academy",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-19",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P07",
+      "title": "Technical writer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 100000,
+      "salaryMax": null,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "United States, except Alaska",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P07",
+      "title": "Technical writer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 100000,
+      "salaryMax": null,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "United States, except Alaska",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P08",
+      "title": "Conference manager",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Hybrid",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P09",
+      "title": "News designer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 100000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Florida only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P09",
+      "title": "News designer",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 100000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Georgia only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P10",
+      "title": "Release manager",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": null,
+      "salaryMax": 127000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P11",
+      "title": "Research associate",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-20",
+      "requiresReview": false,
+      "discoveryOnly": false
+    },
+    {
+      "jobId": "P12",
+      "title": "Technical support lead",
+      "employer": "Blue Larch Example Studio",
+      "countryCodes": [
+        "US"
+      ],
+      "workplace": "Remote",
+      "salaryMin": 108000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "payPeriod": "year",
+      "remoteScope": "Arizona only",
+      "closes": "2026-12-30",
+      "requiresReview": false,
+      "discoveryOnly": true
+    }
+  ]
+}
