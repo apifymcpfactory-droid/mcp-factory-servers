@@ -25,7 +25,7 @@ Copy this input. [Open The Ultimate Sales Signals App in Apify](https://console.
 2. Keep the project reference, start date and source. A company can lead several projects. Match the company independently before enriching its contacts. Hold ambiguous matches.
 3. Give the account owner one question. For example, “Does phase one still need an external component supplier?” Wait for evidence before assigning a budget or starting outreach.
 
-**For a second run**, keep the first search settings and supply the array from `HISTORY.json` in **Signals already seen**. Review changed records against the existing project. Keep each client’s history separate.
+**For a second run**, keep the first search settings and supply the array from `HISTORY.json` in **Signals already seen**. Review changed records against the existing project. Keep each client’s history separate. [See how to check CRM matches and exports](https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261226-signals-72&utm_content=uk-projects#connect).
 
 ## What one search found
 
