@@ -8,6 +8,8 @@ Howth Technology Factory built this for job board owners. Check up to 500 new or
 
 A nursing board has 12 jobs and two paid adverts. One morning the feed goes blank. [See day 6 without signing in](https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html). A failed check leaves the 12 jobs for review. Then try day 37 to see why a known closing date still matters.
 
+[Check the receipt with your agent](../../skills/apify-job-board-refresh-review/SKILL.md) before an XML import. Start with the run you already have. If your target is 5,000 places and the file has 500 jobs, [see how much of a sample fits your board](https://howthtechnologyfactory.pro/insights/job-board-feed-filters.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261226-jobs-fit-01&utm_content=uja-fit-receipt-26) before counting what is missing.
+
 ## Would you send an $88,000 job to the $100,000 list?
 
 The top of the range is $126,000. The starting salary still misses the cut. [Try the n8n example](./n8n-editor-check/) to check pay, work locations and repeated listings before your next alert. The example uses fictional jobs and doesn’t need an Apify account.
