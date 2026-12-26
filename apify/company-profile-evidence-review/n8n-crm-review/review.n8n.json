@@ -1,0 +1,213 @@
+{
+  "name": "The Ultimate Sales Signals App",
+  "nodes": [
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e1",
+      "name": "Start review",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        100
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e2",
+      "name": "Read Apify dataset",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        100
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "https://api.apify.com/v2/datasets/REPLACE_WITH_DATASET_ID/items?format=json&limit=25",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 30000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          },
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e3",
+      "name": "Choose review queue",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        510,
+        80
+      ],
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 3,
+        "output": "={{ !$json.signalId || !$json.company || !$json.sourceUrl || !['review','watch'].includes($json.status) || !['verify identity','resolve conflict','check timing','review'].includes($json.disposition) || !['unmatched','conflict','name only','name + registry ID'].includes($json.match) ? 0 : !$json.crmId || ['unmatched','conflict'].includes($json.match) || $json.disposition === 'resolve conflict' ? 1 : 2 }}"
+      }
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e4",
+      "name": "Hold or check format",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        840,
+        -120
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e5",
+      "name": "Resolve account manually",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        840,
+        100
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e6",
+      "name": "Verify existing account",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        840,
+        320
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e7",
+      "name": "Set up your review",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -70,
+        -340
+      ],
+      "parameters": {
+        "content": "## The Ultimate Sales Signals App\n### Read one completed run\n1. In Apify, open a successful signals run. Check OUTPUT for source gaps and the row count (maximum 25).\n2. In **Read Apify dataset**, replace only `REPLACE_WITH_DATASET_ID` with that run's `defaultDatasetId`.\n3. Select an n8n Header Auth credential. Use `Authorization` as its name and `Bearer YOUR_APIFY_TOKEN` as its value. Keep secrets in the credential manager.\n4. Execute manually. Check the three final nodes and reconcile their combined count with the run. Stop if counts differ.",
+        "width": 740,
+        "height": 360,
+        "color": 5
+      }
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e8",
+      "name": "Review only",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1070,
+        -165
+      ],
+      "parameters": {
+        "content": "## Keep holds in place\nSuppressed accounts, stop signals and unknown formats land here. Check the source before acting. A missing row never clears a hold.",
+        "width": 390,
+        "height": 185,
+        "color": 3
+      }
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e9",
+      "name": "Unresolved",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1070,
+        50
+      ],
+      "parameters": {
+        "content": "## Check unresolved matches\nUse the company, country and source to investigate the record. Never create an account from this queue.",
+        "width": 390,
+        "height": 185,
+        "color": 2
+      }
+    },
+    {
+      "id": "6093daa5-4902-4792-8970-5d1b3daca9e0",
+      "name": "Human check",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1070,
+        270
+      ],
+      "parameters": {
+        "content": "## Check the evidence\nOpen the existing CRM record by ID. Verify name-only matches and timing. A signal gives no permission to contact anyone. This workflow sends nothing and makes no CRM changes.",
+        "width": 390,
+        "height": 220,
+        "color": 5
+      }
+    }
+  ],
+  "connections": {
+    "Start review": {
+      "main": [
+        [
+          {
+            "node": "Read Apify dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Apify dataset": {
+      "main": [
+        [
+          {
+            "node": "Choose review queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Choose review queue": {
+      "main": [
+        [
+          {
+            "node": "Hold or check format",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Resolve account manually",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Verify existing account",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveManualExecutions": false
+  }
+}
