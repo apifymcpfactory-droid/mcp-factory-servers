@@ -7,6 +7,7 @@ Two tenders close on the same day. One supplier needs paperwork in December. Whi
 - [Try the three cases](https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html?utm_source=github&utm_medium=referral&utm_campaign=uta-agents&utm_content=deadline-cases) or [read the cases and six example inputs as JSON](https://howthtechnologyfactory.pro/assets/tenders/agent-examples.json).
 - [Use the free tender deadline skill](../../skills/check-tender-deadlines/SKILL.md) with an agent. Check the original notice first, then compare the affected field with the latest amendment.
 - [Open The Ultimate Tenders App on Apify](https://apify.com/apifmcpfactory/eu-procurement-lead-review) · [Check costs and coverage](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?utm_source=github&utm_medium=referral&utm_campaign=uta-agents&utm_content=mcp-guide#agent-check)
+- [Try the manual n8n quote planner](./n8n-supplier-quotes/). Find the weekend deadline and the bid that clashes when you ask two days earlier. No API key or purchase needed.
 
 ## Connect
 

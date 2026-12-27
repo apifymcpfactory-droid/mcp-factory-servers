@@ -1,0 +1,250 @@
+{
+  "name": "The Ultimate Tenders App | Check supplier quote deadlines",
+  "nodes": [
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb01",
+      "name": "Start a quote review",
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        286
+      ]
+    },
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb02",
+      "name": "Choose notices and supplier clock",
+      "position": [
+        233,
+        286
+      ],
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb03",
+              "name": "hoursBeforeBid",
+              "type": "number",
+              "value": 72
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb04",
+              "name": "supplierZone",
+              "type": "string",
+              "value": "Pacific/Honolulu"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb05",
+              "name": "bids",
+              "type": "array",
+              "value": "[\n  {\n    \"id\": \"OP00484764\",\n    \"item\": \"Portable weighbridge or cargo scale\",\n    \"buyerDeadlineUtc\": \"2027-01-15T01:00:00Z\"\n  },\n  {\n    \"id\": \"OP00487208\",\n    \"item\": \"45-ton reach stacker\",\n    \"buyerDeadlineUtc\": \"2027-01-20T01:00:00Z\"\n  },\n  {\n    \"id\": \"OP00485488\",\n    \"item\": \"Boat, outboard and trailer\",\n    \"buyerDeadlineUtc\": \"2027-01-22T01:00:00Z\"\n  }\n]"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "name": "Separate the three bids",
+      "position": [
+        495,
+        286
+      ],
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb06",
+      "parameters": {
+        "fieldToSplitOut": "bids",
+        "include": "allOtherFields",
+        "options": {
+          "destinationFieldName": "quote"
+        }
+      }
+    },
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb07",
+      "name": "Check weekends and deadline clashes",
+      "position": [
+        753,
+        286
+      ],
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb08",
+              "name": "noticeId",
+              "type": "string",
+              "value": "={{ /^OP[0-9]{8}$/.test($json.quote.id) ? $json.quote.id : 'Check notice ID' }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb09",
+              "name": "item",
+              "type": "string",
+              "value": "={{ /^[A-Za-z0-9]/.test($json.quote.item) ? $json.quote.item : 'Check item' }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb10",
+              "name": "buyerDeadlineUtc",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? ($json.quote.buyerDeadlineUtc) : ('') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb11",
+              "name": "bufferHours",
+              "type": "number",
+              "value": "={{ $json.hoursBeforeBid }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb12",
+              "name": "draftQuoteUtc",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? (DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\")) : ('') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb13",
+              "name": "supplierZone",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? ($json.supplierZone) : ('') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb14",
+              "name": "draftQuoteLocal",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? (DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).setLocale('en-GB').toFormat('ccc, dd LLL yyyy HH:mm:ss ZZ')) : ('') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb15",
+              "name": "workingHours",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? (DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).weekday >= 6 ? 'Weekend. Agree an earlier time' : 'Confirm shifts and holidays') : ('HOLD. Confirm ID, date, supplier zone and buffer') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb16",
+              "name": "clashesWithBid",
+              "type": "string",
+              "value": "={{ (Number.isInteger($json.hoursBeforeBid) && $json.hoursBeforeBid > 0 && $json.hoursBeforeBid <= 8760 && /^OP[0-9]{8}$/.test($json.quote.id) && /T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$/.test($json.quote.buyerDeadlineUtc) && DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).setZone($json.supplierZone).isValid && $('Choose notices and supplier clock').first().json.bids.filter(x=>x.id === $json.quote.id).length === 1) ? ($('Choose notices and supplier clock').first().json.bids.filter(x=>x.buyerDeadlineUtc === DateTime.fromISO($json.quote.buyerDeadlineUtc,{zone:'utc'}).minus({hours:$json.hoursBeforeBid}).toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\")).map(x=>x.id).join(', ')) : ('') }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb17",
+              "name": "source",
+              "type": "string",
+              "value": "={{ /^OP[0-9]{8}$/.test($json.quote.id) ? 'https://projects.worldbank.org/en/projects-operations/procurement-detail/'+$json.quote.id : '' }}"
+            },
+            {
+              "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb18",
+              "name": "agreedQuoteTime",
+              "type": "string",
+              "value": ""
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb19",
+      "name": "Download the quote plan",
+      "parameters": {
+        "operation": "csv",
+        "options": {
+          "fileName": "supplier-quote-plan.csv",
+          "headerRow": true
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1032,
+        286
+      ]
+    },
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb20",
+      "name": "Run the three Tonga cases",
+      "parameters": {
+        "width": 615,
+        "height": 212,
+        "color": 5,
+        "content": "## The Ultimate Tenders App | Supplier quotes\nRun manually and download the last node’s CSV. No account keys, external calls or messages. With a 72-hour buffer the reach stacker quote falls on Saturday in Honolulu.\n\n[See the three dated notices and data credits](https://howthtechnologyfactory.pro/insights/world-bank-tender-deadlines.html#supplier-quotes)"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -10
+      ]
+    },
+    {
+      "id": "2f4d73e5-0131-4ad0-8011-b252af1cdb21",
+      "name": "Try a longer buffer",
+      "parameters": {
+        "width": 615,
+        "height": 212,
+        "color": 4,
+        "content": "## What if you ask two days earlier?\nSet hoursBeforeBid to 120 in the second node and rerun. Look for an exact clash with the scale deadline. Confirm the latest buyer documents, public holidays and supplier hours yourself. No reminders are set.\n\n[Read the setup notes and see how to bring your own notices](https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/eu-procurement-lead-review/n8n-supplier-quotes)"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        551,
+        -10
+      ]
+    }
+  ],
+  "connections": {
+    "Start a quote review": {
+      "main": [
+        [
+          {
+            "node": "Choose notices and supplier clock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Choose notices and supplier clock": {
+      "main": [
+        [
+          {
+            "node": "Separate the three bids",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Separate the three bids": {
+      "main": [
+        [
+          {
+            "node": "Check weekends and deadline clashes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check weekends and deadline clashes": {
+      "main": [
+        [
+          {
+            "node": "Download the quote plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
